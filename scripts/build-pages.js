@@ -13,7 +13,7 @@
  */
 const fs = require('fs');
 const path = require('path');
-const { CONNECTORS, KIND_LABEL, KIND_ORDER, featured, tileHue, monogram } = require('../connectors');
+const { CONNECTORS, KIND_LABEL, KIND_ORDER, LOGOS, featured, tileHue, monogram } = require('../connectors');
 
 const ROOT = path.resolve(__dirname, '..');
 const PUB = path.join(ROOT, 'public');
@@ -21,6 +21,11 @@ const ORIGIN = 'https://omni.mnbresearch.com';
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 function tile(c, size = 44) {
+  const logo = LOGOS[c.id];
+  if (logo) {
+    // White chip: the ground every brand kit draws its mark for.
+    return `<span class="tile" aria-hidden="true" style="width:${size}px;height:${size}px;background:#fff;box-shadow:inset 0 0 0 1px rgba(15,23,42,.12)"><img src="${esc(logo)}" alt="" loading="lazy" decoding="async" style="width:${Math.round(size * 0.64)}px;height:${Math.round(size * 0.64)}px;object-fit:contain"></span>`;
+  }
   const h = tileHue(c.name);
   return `<span class="tile" aria-hidden="true" style="width:${size}px;height:${size}px;font-size:${Math.round(size * 0.34)}px;background:hsl(${h} 30% 16%);color:hsl(${h} 70% 78%);box-shadow:inset 0 0 0 1px hsl(${h} 30% 30%)">${esc(monogram(c.name))}</span>`;
 }

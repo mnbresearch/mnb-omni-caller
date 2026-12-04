@@ -13,7 +13,7 @@ const assert = require('node:assert/strict');
 const fs = require('fs');
 const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
-const { CONNECTORS, FEATURED_IDS, KIND_LABEL, KIND_ORDER, featured, monogram } = require('../connectors');
+const { CONNECTORS, FEATURED_IDS, KIND_LABEL, KIND_ORDER, LOGOS, featured, monogram } = require('../connectors');
 const { staleFiles, START, END } = require('../scripts/build-pages');
 
 function stripComments(src) {
@@ -90,4 +90,12 @@ test('pages are routed, linked, listed and labelled', () => {
   }
   assert.ok(read('public/platform.html').includes('>Illustration<'));
   assert.ok(server.indexOf("app.get('/platform'") < server.indexOf("app.get('*'"), 'must come before the SPA catch-all');
+});
+
+test('every connector shows a logo whose file is shipped', () => {
+  for (const c of CONNECTORS) {
+    assert.ok(LOGOS[c.id], `${c.id} has no logo`);
+    assert.ok(fs.existsSync(path.join(ROOT, 'public', LOGOS[c.id])), LOGOS[c.id]);
+  }
+  assert.ok(fs.existsSync(path.join(ROOT, 'public/logos/SOURCES.md')));
 });

@@ -16,7 +16,7 @@
  * page would connect their Sheet and wait for call outcomes that never come.
  * What is listed here is what a client can actually use.
  *
- * Tiles are lettermarks; MNB never redraws anybody's logo. Pure data.
+ * Tiles show each company's own logo (LOGOS, files in public/logos). Pure data.
  */
 
 const KIND_LABEL = {
@@ -82,6 +82,26 @@ function featured() {
   return FEATURED_IDS.map((id) => by.get(id)).filter(Boolean);
 }
 
+/**
+ * Each tile's mark: the company's own logo, or a plain icon for a capability
+ * that is not a company (email, CSV, a QR code). Files live in public/logos,
+ * sources in public/logos/SOURCES.md; the connectors test fails when a
+ * connector has no logo or its file is missing.
+ */
+const LOGOS = {
+  "csv_export": "/logos/csv_export.svg",
+  "exotel": "/logos/exotel.png",
+  "india_number": "/logos/india_number.svg",
+  "kb_pdf": "/logos/kb_pdf.svg",
+  "kb_web": "/logos/kb_web.svg",
+  "recordings": "/logos/recordings.svg",
+  "rest_api": "/logos/rest_api.svg",
+  "sip": "/logos/sip.svg",
+  "twilio": "/logos/twilio.svg",
+  "whatsapp_summary": "/logos/whatsapp_summary.svg",
+  "widget": "/logos/widget.svg",
+};
+
 function tileHue(name) {
   let h = 0;
   for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) % 360;
@@ -94,4 +114,4 @@ function monogram(name) {
   return (words.length === 1 ? words[0].slice(0, 2) : words[0][0] + words[1][0]).toUpperCase();
 }
 
-module.exports = { KIND_LABEL, KIND_ORDER, CONNECTORS, FEATURED_IDS, featured, tileHue, monogram };
+module.exports = { KIND_LABEL, KIND_ORDER, CONNECTORS, FEATURED_IDS, LOGOS, featured, tileHue, monogram };
