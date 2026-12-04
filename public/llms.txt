@@ -4,6 +4,8 @@
 
 ## Key pages
 - [Home](https://omni.mnbresearch.com/): what the agent does, use cases, industries and pricing
+- [Platform](https://omni.mnbresearch.com/platform): how an agent is built, taught, given a number and put to work, and the controls a client has
+- [Connectors](https://omni.mnbresearch.com/connectors): Indian numbers, Twilio/Exotel/SIP import, website voice widget, knowledge sources, WhatsApp call summaries, CSV export and the API
 - [Contact](https://omni.mnbresearch.com/contact.html)
 - [Privacy](https://omni.mnbresearch.com/privacy.html) · [Terms](https://omni.mnbresearch.com/terms.html) · [Refunds](https://omni.mnbresearch.com/refund.html)
 

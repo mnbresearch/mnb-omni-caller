@@ -2631,6 +2631,10 @@ app.put('/api/admin/org/modules', adminOnly, async (req, res) => {
 /* ================= Static frontend ================= */
 // Public marketing site at the root; the dashboard SPA lives at /app.
 app.get('/', (req, res) => res.sendFile(path.join(__dirname, 'public', 'landing.html')));
+// Generated from connectors.js by scripts/build-pages.js. Named routes so the
+// clean URLs resolve; without them the SPA catch-all below would answer both.
+app.get('/platform', (req, res) => res.sendFile(path.join(__dirname, 'public', 'platform.html')));
+app.get('/connectors', (req, res) => res.sendFile(path.join(__dirname, 'public', 'connectors.html')));
 app.use(express.static(path.join(__dirname, 'public'), { index: false }));
 app.get('*', (req, res) => res.sendFile(path.join(__dirname, 'public', 'index.html')));
 

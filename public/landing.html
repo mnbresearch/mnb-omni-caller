@@ -65,6 +65,9 @@ nav .cta .btn{white-space:nowrap}
 nav .logo{flex-shrink:0}
 @media(max-width:1120px){nav .links{gap:16px;font-size:.86rem}}
 @media(max-width:1040px){nav .links{display:none}}
+/* The two nav buttons ran 68px past a 390px phone, so the whole page slid sideways. */
+@media(max-width:560px){nav .cta .btn.ghost{display:none}nav .cta .btn{padding:10px 14px;font-size:.86rem}}
+html{overflow-x:clip}
 
 /* ===== hero ===== */
 .hero{position:relative;padding:76px 0 60px;overflow:hidden}
@@ -216,6 +219,8 @@ footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;jus
       <span>MNB Research<br><span class="lsub grad-text">Omni Caller</span></span>
     </a>
     <div class="links">
+      <a href="/platform">Platform</a>
+      <a href="/connectors">Connectors</a>
       <a href="#problems">Problems</a>
       <a href="#build">Build an agent</a>
       <a href="#capabilities">Capabilities</a>
@@ -389,7 +394,7 @@ footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;jus
     </div>
 
     <div class="cgrid panel-hide" id="p2">
-      <div class="cap"><span class="ic">&#128222;</span><b>Buy an Indian number</b><p>Search and purchase 79- and 94-series Indian mobile numbers right inside the dashboard.</p></div>
+      <div class="cap"><span class="ic">&#128222;</span><b>Get an Indian number</b><p>Request a 79- or 94-series Indian mobile number from the dashboard; we provision it and attach it to your agent, usually within one business day.</p></div>
       <div class="cap"><span class="ic">&#128228;</span><b>Bring your own number</b><p>Already on Twilio, Exotel or SIP? Import it free and keep the number your customers know.</p></div>
       <div class="cap"><span class="ic">&#9742;</span><b>Place a call instantly</b><p>Type a number, hit dial, and listen to your agent handle a real conversation in seconds.</p></div>
       <div class="cap"><span class="ic">&#127760;</span><b>Web voice widget</b><p>Drop a snippet on your site so visitors talk to your agent from the browser &#8212; no phone call needed.</p></div>
@@ -414,7 +419,7 @@ footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;jus
       <div class="cap"><span class="ic">&#128200;</span><b>Trends over time</b><p>See whether this week actually beat last week, across volume, sentiment and conversion.</p></div>
       <div class="cap"><span class="ic">&#127942;</span><b>Leaderboard</b><p>Compare agents and campaigns side by side to find what is genuinely working.</p></div>
       <div class="cap"><span class="ic">&#9636;</span><b>Command-centre dashboard</b><p>Live KPIs the moment you log in &#8212; calls today, connect rate, follow-ups due and reminders.</p></div>
-      <div class="cap"><span class="ic">&#9881;</span><b>Integrations</b><p>Push every lead and outcome to Google Sheets, Slack, WhatsApp or your own webhook.</p></div>
+      <div class="cap"><span class="ic">&#9881;</span><b>WhatsApp summaries and API</b><p>Send a caller the AI summary of their call on WhatsApp in one click, and pull calls and contacts into your own systems through the API.</p></div>
       <div class="cap"><span class="ic">&#128274;</span><b>Multi-client isolation</b><p>Run many clients from one platform with data strictly separated per account.</p></div>
       <div class="cap"><span class="ic">&#128179;</span><b>Transparent billing</b><p>Prepaid minutes, per-account rates, live balance and full purchase history. No surprise invoices.</p></div>
     </div>
@@ -430,7 +435,7 @@ footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;jus
       <p class="sub" style="margin-top:14px">Same platform, different job. Pick the problem that is costing you money and the agent is shaped around it.</p>
     </div>
     <div class="igrid">
-      <div class="ind reveal"><span class="ic">&#127968;</span><b>Real estate</b><div class="pain">"Enquiries come in at midnight and go cold by morning."</div><p>Calls every new enquiry in seconds, qualifies budget, location and timeline, and books the site visit straight into the calendar.</p></div>
+      <div class="ind reveal"><span class="ic">&#127968;</span><b>Real estate</b><div class="pain">"Enquiries come in at midnight and go cold by morning."</div><p>Calls every new enquiry in seconds, qualifies budget, location and timeline, and hands your team the site-visit request with the call summary.</p></div>
       <div class="ind reveal"><span class="ic">&#127973;</span><b>Clinics and healthcare</b><div class="pain">"Reception cannot answer and treat patients at once."</div><p>Answers appointment, timing and procedure questions, books and reschedules, and rings patients the day before to cut no-shows.</p></div>
       <div class="ind reveal"><span class="ic">&#127891;</span><b>Education and coaching</b><div class="pain">"Hundreds of admission enquiries, five counsellors."</div><p>Handles course, fee and eligibility questions in the student's own language, then routes serious applicants to a counsellor.</p></div>
       <div class="ind reveal"><span class="ic">&#128717;</span><b>Retail and e-commerce</b><div class="pain">"Order status calls swallow the whole support day."</div><p>Answers order, return and stock queries around the clock, and calls back abandoned carts before they forget you.</p></div>
@@ -451,11 +456,42 @@ footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;jus
       <div class="step reveal"><b>Create your account</b><p>Sign up free in under a minute. No card, no sales call to sit through.</p></div>
       <div class="step reveal"><b>Describe your business</b><p>One sentence. The agent, greeting and questions are written for you automatically.</p></div>
       <div class="step reveal"><b>Add your knowledge</b><p>Upload a brochure or paste your site so it answers from your real information.</p></div>
-      <div class="step reveal"><b>Get an Indian number</b><p>Buy one in the dashboard or import the number you already own, free.</p></div>
+      <div class="step reveal"><b>Get an Indian number</b><p>Request one from the dashboard or import the number you already own, free.</p></div>
       <div class="step reveal"><b>Go live and watch</b><p>Place a test call, then let it run. Every conversation is logged and analyzed.</p></div>
     </div>
   </div>
 </section>
+
+<!-- connectors:start (generated by scripts/build-pages.js from connectors.js) -->
+<section class="pad" id="connectors">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Connectors</div>
+      <h2>Works with your numbers, your site and your systems</h2>
+      <p class="sub" style="margin-top:12px">Twilio, Exotel, SIP, a website voice button, WhatsApp summaries and an API — 11 connections, each tied to the code that performs it.</p>
+    </div>
+    <style>
+      .cgrid2{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:34px}
+      .cfeat{display:flex;align-items:center;gap:12px;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:13px;min-width:0}
+      .cfeat:hover{border-color:rgba(255,122,24,.45)}
+      .cfeat .tile{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;font-weight:800;flex-shrink:0}
+      .cfeat span{min-width:0}.cfeat b{display:block;font-size:.9rem}.cfeat small{display:block;color:var(--muted);font-size:.76rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+      @media(max-width:940px){.cgrid2{grid-template-columns:1fr}}
+    </style>
+    <div class="cgrid2">
+      <a href="/connectors" class="cfeat"><span class="tile" aria-hidden="true" style="width:40px;height:40px;font-size:14px;background:hsl(355 30% 16%);color:hsl(355 70% 78%);box-shadow:inset 0 0 0 1px hsl(355 30% 30%)">AI</span><span><b>An Indian calling number</b><small>Ask for a number from the dashboard and MNB provisions it and attaches it to your agent, usually within one business day.</small></span></a>
+      <a href="/connectors" class="cfeat"><span class="tile" aria-hidden="true" style="width:40px;height:40px;font-size:14px;background:hsl(332 30% 16%);color:hsl(332 70% 78%);box-shadow:inset 0 0 0 1px hsl(332 30% 30%)">TW</span><span><b>Twilio</b><small>Already on Twilio? Import the number your customers know and your agent answers and calls from it.</small></span></a>
+      <a href="/connectors" class="cfeat"><span class="tile" aria-hidden="true" style="width:40px;height:40px;font-size:14px;background:hsl(175 30% 16%);color:hsl(175 70% 78%);box-shadow:inset 0 0 0 1px hsl(175 30% 30%)">EX</span><span><b>Exotel</b><small>Bring an Exotel number across with your Exotel API key, token and app id.</small></span></a>
+      <a href="/connectors" class="cfeat"><span class="tile" aria-hidden="true" style="width:40px;height:40px;font-size:14px;background:hsl(167 30% 16%);color:hsl(167 70% 78%);box-shadow:inset 0 0 0 1px hsl(167 30% 30%)">YO</span><span><b>Your own SIP trunk</b><small>Connect any SIP trunk — host, port, credentials and dial prefix — and keep your existing telephony.</small></span></a>
+      <a href="/connectors" class="cfeat"><span class="tile" aria-hidden="true" style="width:40px;height:40px;font-size:14px;background:hsl(179 30% 16%);color:hsl(179 70% 78%);box-shadow:inset 0 0 0 1px hsl(179 30% 30%)">VW</span><span><b>Voice widget for your website</b><small>Paste one script tag and a “Talk to us” button opens a live voice call with your agent, on any site.</small></span></a>
+      <a href="/connectors" class="cfeat"><span class="tile" aria-hidden="true" style="width:40px;height:40px;font-size:14px;background:hsl(298 30% 16%);color:hsl(298 70% 78%);box-shadow:inset 0 0 0 1px hsl(298 30% 30%)">PD</span><span><b>PDF documents</b><small>Upload price lists, brochures and policies as PDFs and tell the agent when to use each one.</small></span></a>
+      <a href="/connectors" class="cfeat"><span class="tile" aria-hidden="true" style="width:40px;height:40px;font-size:14px;background:hsl(26 30% 16%);color:hsl(26 70% 78%);box-shadow:inset 0 0 0 1px hsl(26 30% 30%)">WC</span><span><b>WhatsApp call summary</b><small>Send the caller the AI summary of their call and the next step on WhatsApp in one click — only ever to the number that was on the call.</small></span></a>
+      <a href="/connectors" class="cfeat"><span class="tile" aria-hidden="true" style="width:40px;height:40px;font-size:14px;background:hsl(60 30% 16%);color:hsl(60 70% 78%);box-shadow:inset 0 0 0 1px hsl(60 30% 30%)">RA</span><span><b>REST API &amp; OpenAPI</b><small>Place calls, read call logs and manage contacts from your own software with scoped, rotatable keys, described in an OpenAPI document.</small></span></a>
+    </div>
+    <p class="center" style="margin-top:24px"><a class="btn ghost" href="/connectors">See every connector</a> &nbsp; <a class="btn ghost" href="/platform">Tour the platform</a></p>
+  </div>
+</section>
+<!-- connectors:end -->
 
 <!-- ========== PRICING ========== -->
 <section class="pad" id="pricing" style="background:linear-gradient(180deg,transparent,rgba(255,122,24,.05),transparent)">
@@ -520,6 +556,8 @@ footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;jus
       </div>
       <div>
         <h4>Product</h4>
+        <a href="/platform">Platform</a>
+        <a href="/connectors">Connectors</a>
         <a href="#capabilities">Capabilities</a>
         <a href="#how">How it works</a>
         <a href="#pricing">Pricing</a>
