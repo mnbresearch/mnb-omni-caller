@@ -4,460 +4,1166 @@
 <meta charset="UTF-8" />
 <meta name="msvalidate.01" content="7EBA14D1AD3C44002B53A08BC8A77D1E" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>MNB Omni Caller &#8212; AI Voice Agents by MNB Research</title>
-<meta name="description" content="MNB Omni Caller by MNB Research &#8212; human-sounding AI voice agents that qualify leads, book appointments and answer customers 24/7 in 90+ languages. Describe your business, get a live agent in minutes. From &#8377;12/min." />
+<title>MNB Omni Caller — Enterprise AI Voice Agents by MNB Research</title>
+<meta name="description" content="MNB Omni Caller by MNB Research — human-sounding AI voice agents that qualify leads, book appointments, run outbound campaigns and answer customers 24/7 in 90+ languages. From ₹12/min." />
 <link rel="canonical" href="https://omni.mnbresearch.com/" />
-<meta name="theme-color" content="#0b0b0c" />
+<meta name="theme-color" content="#faf8f4" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="MNB Omni Caller" />
-<meta property="og:title" content="MNB Omni Caller &#8212; AI voice agents that sound human" />
-<meta property="og:description" content="Human-sounding AI voice agents that call, qualify, book and answer customers 24/7 in 90+ languages. Pay-as-you-go from &#8377;12/min. By MNB Research, powered by Abrobot Technologies." />
+<meta property="og:title" content="MNB Omni Caller — Enterprise AI Voice Agents by MNB Research" />
+<meta property="og:description" content="Human-sounding AI voice agents that call, qualify, book and answer customers 24/7 in 90+ languages. Pay-as-you-go from ₹12/min. Built by MNB Research." />
 <meta property="og:url" content="https://omni.mnbresearch.com/" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="MNB Omni Caller &#8212; AI voice agents that sound human" />
-<meta name="twitter:description" content="AI voice agents that call, qualify and convert &#8212; 24/7 in 90+ languages, from &#8377;12/min." />
+<meta name="twitter:title" content="MNB Omni Caller — AI Voice Agents by MNB Research" />
+<meta name="twitter:description" content="AI voice agents that call, qualify and convert — 24/7 in 90+ languages, from ₹12/min." />
 <style>
-:root{
-  --bg:#0b0b0c; --panel:#141416; --panel2:#1c1c20; --border:#2a2a2f;
-  --text:#f4f2ee; --muted:#9a958c; --accent:#ff7a18; --accent2:#ffab5e;
-  --grad:linear-gradient(135deg,#ff7a18,#ffb347);
-  --logoA:#f5f5f5; --logoB:#3a3a3a; --logoC:#0d0d0d;
-  --ok:#43b97f;
+:root {
+  --bg: #faf8f4;
+  --bg-alt: #f2eee6;
+  --surface: #ffffff;
+  --panel: #ffffff;
+  --border: #e4dfd5;
+  --surface-tint: #fcfbf8;
+  --ink: #141416;
+  --ink-2: #3a3835;
+  --muted: #666159;
+  --line: #e4dfd5;
+  --line-strong: #d2cbc0;
+  --dark: #111113;
+  --dark-2: #19191d;
+  --dark-line: #29292f;
+  --dark-text: #f5f3ee;
+  --dark-muted: #9b968d;
+  --accent: #e8640c;
+  --accent-bright: #ff7a18;
+  --accent-soft: rgba(232, 100, 12, 0.09);
+  --accent-border: rgba(232, 100, 12, 0.28);
+  --ok: #1f8a5b;
+  --ok-soft: rgba(31, 138, 91, 0.1);
+  --grad: linear-gradient(135deg, #e8640c 0%, #ff8f3c 100%);
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, Cambria, "Times New Roman", serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 1px 2px rgba(20, 20, 22, 0.04), 0 6px 20px rgba(20, 20, 22, 0.04);
+  --shadow-md: 0 4px 12px rgba(20, 20, 22, 0.05), 0 20px 48px rgba(20, 20, 22, 0.08);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
-.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
-.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.95rem;border:1px solid var(--border);cursor:pointer;transition:.2s}
-.btn.primary{background:var(--grad);border:none;color:#111}
-.btn.primary:hover{filter:brightness(1.08);transform:translateY(-1px)}
-.btn.ghost{background:transparent;color:var(--text)}
-.btn.ghost:hover{border-color:var(--accent);color:var(--accent2)}
-.btn.lg{padding:15px 30px;font-size:1rem}
-h2{font-size:2.15rem;line-height:1.2;letter-spacing:-.02em}
-h3{font-size:1.06rem}
-.pad{padding:84px 0}
-.eyebrow{color:var(--accent2);font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800;margin-bottom:14px}
-.sub{color:var(--muted);max-width:660px}
-.center{text-align:center}
-.center .sub{margin-left:auto;margin-right:auto}
 
-/* ===== logo ===== */
-.logo{display:inline-flex;align-items:center;gap:11px;font-weight:800}
-.mark{width:40px;height:40px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#111;
-  background:linear-gradient(120deg,var(--logoA) 0%,var(--logoB) 30%,var(--logoC) 50%,var(--logoB) 70%,var(--logoA) 100%);
-  background-size:300% 300%;animation:sh 6s ease-in-out infinite;position:relative}
-.mark::after{content:"";position:absolute;inset:-2px;border-radius:12px;background:var(--grad);opacity:.45;z-index:-1;filter:blur(6px);animation:gl 6s ease-in-out infinite}
-@keyframes sh{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
-@keyframes gl{0%,100%{opacity:.25}50%{opacity:.6}}
-.logo .lsub{font-size:.66rem;letter-spacing:.5px;text-transform:uppercase;font-weight:700}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; }
 
-/* ===== nav ===== */
-nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(12px);background:rgba(11,11,12,.78);border-bottom:1px solid var(--border)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
-nav .links{display:flex;gap:20px;align-items:center}
-nav .links a{color:var(--muted);font-weight:600;font-size:.9rem;white-space:nowrap}
-nav .links a:hover{color:var(--text)}
-nav .cta{display:flex;gap:10px;align-items:center;flex-shrink:0}
-nav .cta .btn{white-space:nowrap}
-nav .logo{flex-shrink:0}
-@media(max-width:1120px){nav .links{gap:16px;font-size:.86rem}}
-@media(max-width:1040px){nav .links{display:none}}
-/* The two nav buttons ran 68px past a 390px phone, so the whole page slid sideways. */
-@media(max-width:560px){nav .cta .btn.ghost{display:none}nav .cta .btn{padding:10px 14px;font-size:.86rem}}
-html{overflow-x:clip}
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.pad { padding: 92px 0; }
+.serif { font-family: var(--serif); font-weight: 400; letter-spacing: -0.02em; }
+.accent-text { color: var(--accent); }
 
-/* ===== hero ===== */
-.hero{position:relative;padding:76px 0 60px;overflow:hidden}
-.hero::before{content:"";position:absolute;top:-200px;right:-160px;width:640px;height:640px;border-radius:50%;
-  background:radial-gradient(circle,rgba(255,122,24,.18),transparent 62%);pointer-events:none}
-.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center;position:relative}
-.hero h1{font-size:3.15rem;line-height:1.08;letter-spacing:-.03em;margin-bottom:18px}
-.hero .lead{color:var(--muted);font-size:1.08rem;margin-bottom:26px;max-width:560px}
-.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--border);border-radius:30px;font-size:.8rem;color:var(--muted);margin-bottom:22px}
-.badge .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(255,122,24,.18)}
-.hero .mini{display:flex;gap:24px;color:var(--muted);font-size:.85rem;flex-wrap:wrap;margin-top:26px}
-.hero .mini b{color:var(--text)}
+/* ===== Announcement Bar ===== */
+.ticker {
+  background: var(--dark);
+  color: var(--dark-text);
+  font-size: 0.8rem;
+  padding: 8px 16px;
+  text-align: center;
+  border-bottom: 1px solid var(--dark-line);
+}
+.ticker a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dark-text);
+  opacity: 0.92;
+  transition: opacity .15s;
+}
+.ticker a:hover { opacity: 1; }
+.ticker-pill {
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
 
-/* typed headline */
-.typed-line{display:block;min-height:1.12em}
-@media (max-width:640px){.typed-line{min-height:2.2em}}
-#typed{color:transparent;background:var(--grad);-webkit-background-clip:text;background-clip:text}
-.caret{display:inline-block;width:3px;height:.92em;background:var(--accent);margin-left:4px;vertical-align:-2px;animation:blink .9s steps(1) infinite;border-radius:2px}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+/* ===== Navigation ===== */
+nav.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 60;
+  background: rgba(250, 248, 244, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+nav.topbar .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+  gap: 16px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.brand-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--dark);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  position: relative;
+}
+.brand-mark::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+}
+.brand-text { display: flex; flex-direction: column; line-height: 1.12; }
+.brand-name { font-size: 0.98rem; font-weight: 700; color: var(--ink); }
+.brand-sub { font-size: 0.68rem; font-weight: 600; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
 
-/* ===== live call mock ===== */
-.mock{background:linear-gradient(160deg,var(--panel),#0e0e10);border:1px solid var(--border);border-radius:22px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
-.mock .top{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
-.mock .who{display:flex;align-items:center;gap:10px}
-.mock .av{width:38px;height:38px;border-radius:50%;background:var(--grad);display:flex;align-items:center;justify-content:center;font-weight:800;color:#111}
-.mock .live{font-size:.72rem;color:var(--ok);display:flex;align-items:center;gap:6px}
-.mock .live::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok);animation:pulse 1.4s infinite}
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
-.scene{font-size:.72rem;color:var(--muted);margin-bottom:12px;border-bottom:1px solid var(--border);padding-bottom:10px}
-.scene b{color:var(--accent2)}
-.wave{display:flex;align-items:flex-end;gap:3px;height:42px;margin-bottom:14px}
-.wave span{flex:1;background:var(--grad);border-radius:2px;animation:eq 1.1s ease-in-out infinite}
-@keyframes eq{0%,100%{height:14%}50%{height:100%}}
-.convo{min-height:232px;display:flex;flex-direction:column;gap:9px}
-.bubble{background:var(--panel2);border:1px solid var(--border);border-radius:12px;padding:10px 13px;font-size:.88rem}
-.bubble small{display:block;font-size:.62rem;letter-spacing:.12em;color:var(--muted);margin-bottom:3px}
-.bubble.agent{background:rgba(255,122,24,.09);border-color:rgba(255,122,24,.3)}
-.bubble.agent small{color:var(--accent2)}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.nav-links a {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: color .15s;
+  white-space: nowrap;
+}
+.nav-links a:hover { color: var(--ink); }
+.nav-links a.ext {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ink-2);
+  font-weight: 600;
+}
+.nav-cta { display: flex; align-items: center; gap: 10px; }
 
-/* ===== strip ===== */
-.strip{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:20px 0;color:var(--muted)}
-.strip .wrap{display:flex;gap:38px;justify-content:center;flex-wrap:wrap;font-size:.9rem}
-.strip b{color:var(--text)}
+/* ===== Buttons ===== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  transition: all .18s ease;
+  white-space: nowrap;
+}
+.btn:hover { border-color: var(--ink); background: rgba(20, 20, 22, 0.03); }
+.btn.ghost { background: transparent; color: var(--ink); border-color: var(--line-strong); }
+.btn.ghost:hover { border-color: var(--accent); color: var(--accent); }
+.sub { color: var(--muted); max-width: 640px; }
+.center .sub { margin-left: auto; margin-right: auto; }
+.btn.primary {
+  background: var(--dark);
+  color: #fff;
+  border-color: var(--dark);
+}
+.btn.primary:hover { background: #26262b; transform: translateY(-1px); box-shadow: var(--shadow-sm); }
+.btn.accent {
+  background: var(--grad);
+  color: #fff;
+  border: none;
+}
+.btn.accent:hover { filter: brightness(1.06); transform: translateY(-1px); box-shadow: 0 8px 24px rgba(232, 100, 12, 0.25); }
+.btn.lg { padding: 13px 26px; font-size: 0.95rem; }
+.btn.dark-ghost {
+  border-color: var(--dark-line);
+  color: var(--dark-text);
+  background: rgba(255, 255, 255, 0.03);
+}
+.btn.dark-ghost:hover { border-color: #555562; background: rgba(255, 255, 255, 0.07); }
 
-/* ===== problems ===== */
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
-.pcard{background:var(--panel);border:1px solid var(--border);border-radius:16px;padding:22px;transition:.25s}
-.pcard:hover{border-color:rgba(255,122,24,.45);transform:translateY(-3px)}
-.pcard .q{font-weight:800;font-size:1.02rem;margin-bottom:8px;display:flex;gap:9px;align-items:flex-start}
-.pcard .q i{font-style:normal;color:#e0654a}
-.pcard p{color:var(--muted);font-size:.9rem}
-.pcard .fix{margin-top:12px;padding-top:12px;border-top:1px solid var(--border);font-size:.86rem;color:var(--text)}
-.pcard .fix b{color:var(--ok)}
+/* ===== Typography Helpers ===== */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+h2.sec-title {
+  font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+.sec-sub {
+  color: var(--muted);
+  font-size: 1.04rem;
+  max-width: 640px;
+  margin-top: 14px;
+}
+.center { text-align: center; }
+.center .sec-sub { margin-left: auto; margin-right: auto; }
 
-/* ===== builder demo ===== */
-.builder{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;margin-top:40px}
-.bpane{background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:20px}
-.bpane h4{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
-.bin{background:#0e0e10;border:1px solid var(--border);border-radius:12px;padding:14px;min-height:112px;font-size:.93rem}
-.brow{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--border);font-size:.88rem;opacity:0;transform:translateY(6px);transition:.45s}
-.brow.on{opacity:1;transform:none}
-.brow:last-child{border-bottom:none}
-.brow span:first-child{color:var(--muted)}
-.brow span:last-child{font-weight:700;text-align:right}
-.bdone{margin-top:14px;font-size:.84rem;color:var(--ok);opacity:0;transition:.5s}
-.bdone.on{opacity:1}
+/* ===== Hero ===== */
+.hero {
+  padding: 64px 0 72px;
+  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(900px 420px at 85% -5%, rgba(232, 100, 12, 0.08), transparent 65%),
+    radial-gradient(700px 380px at 10% 10%, rgba(20, 20, 22, 0.03), transparent 60%),
+    var(--bg);
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 48px;
+  align-items: center;
+}
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-sm);
+}
+.hero-pill .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ok);
+  box-shadow: 0 0 0 3px var(--ok-soft);
+}
+.hero h1 {
+  font-size: clamp(2.4rem, 4.7vw, 3.85rem);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+  color: var(--ink);
+}
+.hero h1 .typed-wrap {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--accent);
+  min-height: 1.15em;
+}
+.caret {
+  display: inline-block;
+  width: 2px;
+  height: 0.88em;
+  background: var(--accent);
+  vertical-align: -0.08em;
+  margin-left: 3px;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
 
-/* ===== capabilities ===== */
-.tabs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:34px 0 26px}
-.tab{padding:9px 18px;border-radius:30px;border:1px solid var(--border);background:transparent;color:var(--muted);font-weight:700;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit}
-.tab:hover{color:var(--text)}
-.tab.on{background:var(--grad);border-color:transparent;color:#111}
-.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.cap{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px;transition:.25s}
-.cap:hover{border-color:rgba(255,122,24,.45);transform:translateY(-3px)}
-.cap .ic{font-size:1.25rem;margin-bottom:9px;display:block}
-.cap b{display:block;margin-bottom:5px;font-size:.98rem}
-.cap p{color:var(--muted);font-size:.86rem}
-.panel-hide{display:none}
+.hero-lead {
+  margin-top: 20px;
+  font-size: 1.08rem;
+  color: var(--muted);
+  max-width: 560px;
+  line-height: 1.65;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+.hero-meta {
+  margin-top: 16px;
+  font-size: 0.83rem;
+  color: var(--muted);
+}
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.hero-stat b { display: block; font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
+.hero-stat span { font-size: 0.78rem; color: var(--muted); }
 
-/* ===== industries ===== */
-.igrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.ind{background:linear-gradient(160deg,var(--panel),#0e0e10);border:1px solid var(--border);border-radius:16px;padding:22px}
-.ind .ic{font-size:1.5rem;display:block;margin-bottom:10px}
-.ind b{display:block;font-size:1.02rem;margin-bottom:8px}
-.ind .pain{color:#e0894a;font-size:.84rem;margin-bottom:8px;font-style:italic}
-.ind p{color:var(--muted);font-size:.87rem}
+/* ===== Live Call Simulator Card ===== */
+.call-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+}
+.call-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface-tint);
+}
+.agent-id { display: flex; align-items: center; gap: 11px; }
+.agent-av {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--dark);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+.live-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ok);
+  background: var(--ok-soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.live-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ok);
+  animation: pulse 1.8s ease-in-out infinite;
+}
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
 
-/* ===== steps ===== */
-.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:42px;counter-reset:s}
-.step{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:20px;position:relative}
-.step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:var(--grad);color:#111;font-weight:800;font-size:.9rem;margin-bottom:12px}
-.step b{display:block;margin-bottom:6px;font-size:.96rem}
-.step p{color:var(--muted);font-size:.85rem}
+.call-card-body { padding: 18px 20px 20px; }
+.scene-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.scene-bar b { color: var(--ink); font-weight: 600; }
+.wave {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  height: 28px;
+  margin-bottom: 14px;
+  padding: 0 2px;
+}
+.wave span {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--accent);
+  opacity: 0.75;
+  animation: eq 1s ease-in-out infinite;
+}
+@keyframes eq { 0%, 100% { height: 5px; opacity: 0.4; } 50% { height: 24px; opacity: 0.95; } }
 
-/* ===== pricing ===== */
-.pricebox{max-width:560px;margin:42px auto 0;background:linear-gradient(160deg,var(--panel),#0e0e10);border:1px solid rgba(255,122,24,.4);border-radius:22px;padding:34px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.pricebox .amt{font-size:3.4rem;font-weight:800;letter-spacing:-.03em;line-height:1}
-.pricebox .per{color:var(--muted);margin-bottom:20px}
-.plist{text-align:left;display:grid;gap:9px;margin:22px 0}
-.plist div{font-size:.92rem;display:flex;gap:9px}
-.plist i{font-style:normal;color:var(--ok)}
+.convo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 230px;
+  max-height: 250px;
+  overflow-y: auto;
+}
+.bubble {
+  padding: 10px 13px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  line-height: 1.48;
+  max-width: 90%;
+  background: var(--bg-alt);
+  color: var(--ink);
+  align-self: flex-end;
+  border: 1px solid var(--line);
+}
+.bubble.agent {
+  align-self: flex-start;
+  background: var(--surface-tint);
+  border-color: var(--accent-border);
+}
+.bubble small {
+  display: block;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+.bubble.agent small { color: var(--accent); }
 
-/* ===== faq ===== */
-.faq{max-width:820px;margin:40px auto 0;display:grid;gap:10px}
-details{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:16px 18px}
-details[open]{border-color:rgba(255,122,24,.35)}
-summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";float:right;color:var(--accent);font-weight:800}
-details[open] summary::after{content:"\2013"}
-details p{color:var(--muted);font-size:.91rem;margin-top:10px}
+/* ===== Trust Ribbon ===== */
+.trust-strip {
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  padding: 18px 0;
+}
+.trust-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+.trust-items strong { color: var(--ink); font-weight: 600; }
+.trust-link {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
-/* ===== final cta ===== */
-.final{background:linear-gradient(160deg,rgba(255,122,24,.12),transparent);border-top:1px solid var(--border);padding:84px 0;text-align:center}
+/* ===== Problem / Solution Grid ===== */
+.pgrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  margin-top: 44px;
+  box-shadow: var(--shadow-sm);
+}
+.pcard {
+  background: var(--surface);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+.pcard-q { font-size: 1.02rem; font-weight: 700; color: var(--ink); line-height: 1.35; }
+.pcard-p { font-size: 0.88rem; color: var(--muted); margin-top: 8px; }
+.pcard-fix {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+  font-size: 0.84rem;
+  color: var(--ink-2);
+}
+.pcard-fix b { color: var(--ok); font-weight: 700; }
 
-/* ===== footer ===== */
-footer{border-top:1px solid var(--border);padding:52px 0 28px;color:var(--muted);font-size:.88rem}
-footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin-bottom:34px}
-footer h4{color:var(--text);font-size:.92rem;margin-bottom:12px}
-footer a{display:block;margin-bottom:8px}
-footer a:hover{color:var(--accent2)}
-footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.82rem}
+/* ===== Capabilities Suite (Sarvam-style tabbed platform showcase) ===== */
+.suite-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 36px 0 28px;
+}
+.suite-tab {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .16s;
+}
+.suite-tab:hover { color: var(--ink); border-color: var(--ink); }
+.suite-tab.on {
+  background: var(--dark);
+  color: #fff;
+  border-color: var(--dark);
+}
+.cgrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.cgrid.panel-hide { display: none; }
+.cap {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: transform .18s, box-shadow .18s, border-color .18s;
+}
+.cap:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+  border-color: var(--line-strong);
+}
+.cap-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.cap-ico {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--bg-alt);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.05rem;
+}
+.cap-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+.cap h3 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; color: var(--ink); }
+.cap p { font-size: 0.87rem; color: var(--muted); line-height: 1.55; }
 
-/* ===== reveal ===== */
-.reveal{opacity:0;transform:translateY(24px);transition:.7s}
-.reveal.in{opacity:1;transform:none}
+/* ===== Instant Agent Builder Demo ===== */
+.builder-sec { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.builder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 40px;
+}
+.bpane {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  box-shadow: var(--shadow-sm);
+}
+.bpane h4 {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.bin {
+  min-height: 120px;
+  padding: 16px;
+  border-radius: 12px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.brow {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.86rem;
+  opacity: 0.45;
+  transition: opacity .25s;
+}
+.brow.on { opacity: 1; }
+.brow span:first-child { color: var(--muted); font-weight: 500; white-space: nowrap; }
+.brow span:last-child { color: var(--ink); font-weight: 600; text-align: right; }
+.bdone {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--ok-soft);
+  color: var(--ok);
+  font-size: 0.84rem;
+  font-weight: 700;
+  opacity: 0;
+  transition: opacity .25s;
+}
+.bdone.on { opacity: 1; }
 
-@media(max-width:940px){
-  .hero .wrap{grid-template-columns:1fr}
-  .hero h1{font-size:2.35rem}
-  h2{font-size:1.7rem}
-  .pgrid,.cgrid,.igrid{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr 1fr}
-  .builder{grid-template-columns:1fr}
-  footer .cols{grid-template-columns:1fr 1fr}
-  .pad{padding:60px 0}
+/* ===== Dark Contrast Enterprise & Developer Section ===== */
+.dark-band {
+  background: var(--dark);
+  color: var(--dark-text);
+  padding: 96px 0;
+  border-top: 1px solid var(--dark-line);
+  border-bottom: 1px solid var(--dark-line);
+}
+.dark-band .sec-sub { color: var(--dark-muted); }
+.dev-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 36px;
+  align-items: start;
+  margin-top: 44px;
+}
+.dev-pillars {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+.dev-pillar {
+  background: var(--dark-2);
+  border: 1px solid var(--dark-line);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+}
+.dev-pillar h3 { font-size: 0.98rem; font-weight: 700; color: #fff; margin-bottom: 5px; }
+.dev-pillar p { font-size: 0.86rem; color: var(--dark-muted); line-height: 1.55; }
+
+.code-card {
+  background: #0b0b0d;
+  border: 1px solid var(--dark-line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+}
+.code-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  background: #151518;
+  border-bottom: 1px solid var(--dark-line);
+}
+.code-tabs { display: flex; gap: 6px; }
+.code-tab {
+  padding: 5px 12px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--dark-muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.code-tab.on {
+  background: rgba(255, 122, 24, 0.14);
+  border-color: rgba(255, 122, 24, 0.35);
+  color: var(--accent-bright);
+}
+.code-body {
+  padding: 20px;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  line-height: 1.65;
+  color: #e4e2dc;
+  overflow-x: auto;
+  white-space: pre;
+}
+.code-body.hide { display: none; }
+.code-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 18px;
+  background: #151518;
+  border-top: 1px solid var(--dark-line);
+  font-size: 0.78rem;
+  color: var(--dark-muted);
+}
+.code-foot a { color: var(--accent-bright); font-weight: 600; }
+
+/* ===== Industries ===== */
+.igrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 44px;
+}
+.ind {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px;
+}
+.ind-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.ind-ico { font-size: 1.35rem; }
+.ind h3 { font-size: 1.02rem; font-weight: 700; }
+.ind-pain {
+  font-size: 0.83rem;
+  font-style: italic;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.ind p { font-size: 0.87rem; color: var(--muted); line-height: 1.55; }
+
+/* ===== Steps ===== */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 44px;
+}
+.step {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 18px;
+}
+.step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bg-alt);
+  border: 1px solid var(--line-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+.step h3 { font-size: 0.94rem; font-weight: 700; margin-bottom: 6px; }
+.step p { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+
+/* ===== Pricing ===== */
+.pricing-sec { background: var(--bg-alt); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.price-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 28px;
+  max-width: 960px;
+  margin: 44px auto 0;
+  align-items: stretch;
+}
+.pricebox {
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.price-amt {
+  font-size: 3.4rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+}
+.price-amt span { font-size: 1.15rem; font-weight: 600; color: var(--muted); }
+.price-per { font-size: 0.9rem; color: var(--muted); margin-top: 8px; }
+.plist { margin: 24px 0; display: grid; gap: 11px; }
+.plist div { display: flex; align-items: flex-start; gap: 10px; font-size: 0.9rem; color: var(--ink-2); }
+.plist i { color: var(--ok); font-style: normal; font-weight: 800; }
+.price-side {
+  background: var(--dark);
+  color: var(--dark-text);
+  border-radius: var(--radius-lg);
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.price-side h3 { font-size: 1.35rem; font-weight: 700; line-height: 1.25; }
+.price-side p { color: var(--dark-muted); font-size: 0.92rem; margin-top: 10px; }
+.mnb-callout {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--dark-2);
+  border: 1px solid var(--dark-line);
+}
+.mnb-callout-title { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent-bright); font-weight: 700; }
+.mnb-callout p { font-size: 0.85rem; margin-top: 6px; }
+.mnb-callout a { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 0.86rem; font-weight: 700; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+/* ===== FAQ ===== */
+.faq { max-width: 820px; margin: 40px auto 0; display: grid; gap: 10px; }
+.faq details {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px 22px;
+}
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.96rem;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.2rem; color: var(--muted); font-weight: 400; }
+.faq details[open] summary::after { content: "−"; color: var(--accent); }
+.faq details p { margin-top: 12px; color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
+
+/* ===== Final CTA ===== */
+.final {
+  padding: 92px 0;
+  text-align: center;
+  background: radial-gradient(750px 320px at 50% 0%, rgba(232, 100, 12, 0.08), transparent 70%), var(--bg);
+  border-top: 1px solid var(--line);
+}
+.final h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.03em; max-width: 740px; margin: 0 auto; line-height: 1.12; }
+
+/* ===== Footer ===== */
+footer {
+  background: var(--dark);
+  color: var(--dark-muted);
+  padding: 64px 0 36px;
+  border-top: 1px solid var(--dark-line);
+}
+.fcols {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr 1fr;
+  gap: 28px;
+}
+footer h4 {
+  color: #fff;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 14px;
+}
+footer a {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--dark-muted);
+  margin-bottom: 9px;
+  transition: color .15s;
+}
+footer a:hover { color: #fff; }
+.fbot {
+  margin-top: 42px;
+  padding-top: 22px;
+  border-top: 1px solid var(--dark-line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.8rem;
+}
+
+/* ===== Reveal animation ===== */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
+.reveal.in { opacity: 1; transform: none; }
+
+/* ===== Responsive ===== */
+@media (max-width: 980px) {
+  .hero-grid, .builder, .dev-grid, .price-grid { grid-template-columns: 1fr; }
+  .pgrid, .cgrid, .igrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fcols { grid-template-columns: 1fr 1fr; }
+  .nav-links { display: none; }
+}
+@media (max-width: 600px) {
+  .pad { padding: 64px 0; }
+  .pgrid, .cgrid, .igrid, .steps { grid-template-columns: 1fr; }
+  .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fcols { grid-template-columns: 1fr; }
 }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://omni.mnbresearch.com/#app","name":"MNB Omni Caller","url":"https://omni.mnbresearch.com/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"AI voice agents that answer and make calls, qualify leads, book appointments, send reminders and follow up, 24/7, in 90+ languages, with Indian phone numbers included.","offers":{"@type":"Offer","price":"12","priceCurrency":"INR","description":"Pay-as-you-go, per minute"},"publisher":{"@id":"https://www.mnbresearch.com/#organization"}},{"@type":"Organization","@id":"https://www.mnbresearch.com/#organization","name":"MNB Research","legalName":"Abrobot Technologies Private Limited","url":"https://www.mnbresearch.com","address":{"@type":"PostalAddress","streetAddress":"1945 P, Sainik Colony, Sector 49","addressLocality":"Faridabad","addressRegion":"Haryana","postalCode":"121001","addressCountry":"IN"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://omni.mnbresearch.com/#app","name":"MNB Omni Caller","url":"https://omni.mnbresearch.com/","applicationCategory":"BusinessApplication","operatingSystem":"Web","description":"Enterprise AI voice agents that answer and make calls, qualify leads, book appointments, run bulk campaigns and deliver call analytics, 24/7, in 90+ languages, with Indian phone numbers included.","offers":{"@type":"Offer","price":"12","priceCurrency":"INR","description":"Pay-as-you-go, per minute"},"publisher":{"@id":"https://www.mnbresearch.com/#organization"}},{"@type":"Organization","@id":"https://www.mnbresearch.com/#organization","name":"MNB Research","legalName":"Abrobot Technologies Private Limited","url":"https://www.mnbresearch.com","address":{"@type":"PostalAddress","streetAddress":"1945 P, Sainik Colony, Sector 49","addressLocality":"Faridabad","addressRegion":"Haryana","postalCode":"121001","addressCountry":"IN"}}]}</script>
 </head>
 <body>
 
-<nav>
+<!-- Announcement Ticker -->
+<div class="ticker">
+  <a href="/app#getstarted">
+    <span class="ticker-pill">New</span>
+    <span>MNB Omni Caller 2.0 — Role-Personalised Workspaces, 31-Tool Directory &amp; Developer REST API v1</span>
+    <span aria-hidden="true">&rarr;</span>
+  </a>
+</div>
+
+<!-- Sticky Navigation -->
+<nav class="topbar">
   <div class="wrap">
-    <a class="logo" href="/">
-      <span class="mark">MNB</span>
-      <span>MNB Research<br><span class="lsub grad-text">Omni Caller</span></span>
+    <a class="brand" href="/">
+      <span class="brand-mark">MNB</span>
+      <span class="brand-text">
+        <span class="brand-name">MNB Omni Caller</span>
+        <span class="brand-sub">by MNB Research</span>
+      </span>
     </a>
-    <div class="links">
+
+    <div class="nav-links">
       <a href="/platform">Platform</a>
       <a href="/connectors">Connectors</a>
-      <a href="#problems">Problems</a>
-      <a href="#build">Build an agent</a>
-      <a href="#capabilities">Capabilities</a>
+      <a href="#developers">Developers</a>
       <a href="#usecases">Industries</a>
       <a href="#pricing">Pricing</a>
-      <a href="/contact.html">Contact</a>
+      <a class="ext" href="https://www.mnbresearch.com" target="_blank" rel="noopener">MNB Research &#8599;</a>
     </div>
-    <div class="cta">
-      <a class="btn ghost" href="/app">Sign in</a>
+
+    <div class="nav-cta">
+      <a class="btn" href="/app">Sign in</a>
       <a class="btn primary" href="/app#signup">Get started free</a>
     </div>
   </div>
 </nav>
 
+<!-- Hero -->
 <header class="hero">
   <div class="wrap">
-    <div>
-      <div class="badge"><span class="dot"></span> The AI calling platform for modern businesses</div>
-      <h1>
-        Your AI voice agent that
-        <span class="typed-line"><span id="typed"></span><span class="caret"></span></span>
-      </h1>
-      <p class="lead">Describe your business in a sentence. MNB Omni Caller builds a human-sounding voice agent that calls, qualifies, books and follows up &#8212; 24/7, in 90+ languages, under your own brand.</p>
-      <div class="cta">
-        <a class="btn primary lg" href="/app#signup">Build my agent free</a>
-        <a class="btn ghost lg" href="/app" onclick="mnbDemo();return false">&#9654; Watch a live demo</a>
+    <div class="hero-grid">
+      <div>
+        <div class="hero-pill">
+          <span class="dot"></span>
+          <span>Built by <a href="https://www.mnbresearch.com" target="_blank" rel="noopener" style="text-decoration:underline;text-underline-offset:2px">MNB Research</a> &middot; India's Voice AI Calling Platform</span>
+        </div>
+        <h1>
+          AI voice agents that
+          <span class="typed-wrap"><span id="typed"></span><span class="caret"></span></span>
+        </h1>
+        <p class="hero-lead">
+          Describe your business in one sentence. MNB Omni Caller builds a natural, multilingual voice agent that answers inbound calls, qualifies leads, runs outbound campaigns, and logs every transcript &mdash; 24/7 in 90+ languages.
+        </p>
+        <div class="hero-actions">
+          <a class="btn accent lg" href="/app#signup">Build your agent free &rarr;</a>
+          <a class="btn lg" href="/app" onclick="mnbDemo();return false">&#9654; Explore live demo</a>
+          <a class="btn lg" href="https://www.mnbresearch.com" target="_blank" rel="noopener">Visit MNB Research &#8599;</a>
+        </div>
+        <p class="hero-meta">No card required to start &middot; &#8377;12/min connected talk time &middot; Indian numbers &amp; BYO SIP/Twilio/Exotel</p>
+
+        <div class="hero-stats">
+          <div class="hero-stat"><b>1,000+</b><span>Previewable voices</span></div>
+          <div class="hero-stat"><b>90+</b><span>Languages &amp; accents</span></div>
+          <div class="hero-stat"><b>&#8377;12/min</b><span>Pay-as-you-go rate</span></div>
+          <div class="hero-stat"><b>31 Tools</b><span>Role-personalised OS</span></div>
+        </div>
       </div>
-      <p style="margin-top:16px;color:var(--muted);font-size:.85rem">No card to start &#183; &#8377;12/min pay-as-you-go &#183; Indian numbers included &#183; cancel anytime</p>
-      <div class="mini">
-        <span><b>1000+</b> voices</span>
-        <span><b>90+</b> languages</span>
-        <span><b>24/7</b> answering</span>
-        <span><b>Minutes</b> to launch</span>
+
+      <!-- Live Call Simulator -->
+      <div class="call-card">
+        <div class="call-card-head">
+          <div class="agent-id">
+            <div class="agent-av">R</div>
+            <div>
+              <div style="font-weight:700;font-size:.92rem">Riya &middot; Voice Agent</div>
+              <div style="font-size:.75rem;color:var(--muted)">MNB Omni Caller</div>
+            </div>
+          </div>
+          <span class="live-badge">Live conversation</span>
+        </div>
+        <div class="call-card-body">
+          <div class="scene-bar">
+            <span>Scenario: <b id="scene">Real estate &middot; lead follow-up</b></span>
+            <span>Real-time STT + LLM + TTS</span>
+          </div>
+          <div class="wave" id="wave"></div>
+          <div class="convo" id="convo"></div>
+        </div>
       </div>
-    </div>
-    <div class="mock">
-      <div class="top">
-        <div class="who"><div class="av">R</div><div><b>Riya</b><br><span style="color:var(--muted);font-size:.75rem">MNB Omni Caller agent</span></div></div>
-        <span class="live">Live call</span>
-      </div>
-      <div class="scene">Scenario: <b id="scene">Real estate &#183; lead follow-up</b></div>
-      <div class="wave" id="wave"></div>
-      <div class="convo" id="convo"></div>
     </div>
   </div>
 </header>
 
-<div class="strip">
+<!-- Trust Ribbon -->
+<div class="trust-strip">
   <div class="wrap">
-    <span>&#9889; <b>Live in minutes</b></span>
-    <span>&#128222; <b>Indian numbers included</b></span>
-    <span>&#128274; <b>Data isolated per client</b></span>
-    <span>&#128202; <b>Every call analyzed</b></span>
-    <span>&#127757; <b>Reaches 70+ countries</b></span>
+    <div class="trust-items">
+      <span>Featured on <strong>Shark Tank India</strong></span>
+      <span><strong>DPIIT-Recognised</strong> Technology Startup</span>
+      <span><strong>5.0 &#9733; on Google</strong> &middot; 2,000+ businesses served by <a class="trust-link" href="https://www.mnbresearch.com" target="_blank" rel="noopener">MNB Research</a></span>
+      <span><strong>Strict Tenant Isolation</strong> &middot; Scoped per account</span>
+    </div>
   </div>
 </div>
 
-<section class="pad" style="padding-top:48px;padding-bottom:12px">
-  <div class="wrap center">
-    <p class="reveal" style="color:var(--muted);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin-bottom:16px">Built and backed by a recognised team</p>
-    <div class="reveal" style="display:flex;gap:12px 18px;flex-wrap:wrap;justify-content:center;align-items:center;font-weight:700;font-size:.98rem">
-      <span>Featured on Shark Tank India</span><span style="opacity:.35">&#9679;</span>
-      <span>DPIIT-recognised startup</span><span style="opacity:.35">&#9679;</span>
-      <span>MNB Research: 5.0 on Google, 2,000+ businesses served across its products</span>
-    </div>
-  </div>
-</section>
-
-<!-- ========== PROBLEMS ========== -->
+<!-- Problems Fixed -->
 <section class="pad" id="problems">
   <div class="wrap">
     <div class="center reveal">
-      <div class="eyebrow">The real cost of a missed call</div>
-      <h2>Does any of this sound familiar?</h2>
-      <p class="sub" style="margin-top:14px">Most businesses do not lose deals because their product is weak. They lose them because nobody picked up the phone in time.</p>
+      <div class="eyebrow">Speed-to-lead &amp; 24/7 Operations</div>
+      <h2 class="sec-title">Every missed call is revenue left on the table.</h2>
+      <p class="sec-sub">Customers don't wait for office hours. MNB Omni Caller eliminates callback delays, repetitive FAQ handling, and unrecorded conversations.</p>
     </div>
-    <div class="pgrid">
-      <div class="pcard reveal">
-        <div class="q"><i>&#10007;</i> "We call leads back the next day."</div>
-        <p>By then they have already spoken to three competitors. Speed-to-lead is the whole game, and a human team cannot answer at 11 p.m.</p>
-        <div class="fix"><b>&#10003; Fixed:</b> your agent calls a new lead within seconds of the form being filled &#8212; any hour, any day.</div>
-      </div>
-      <div class="pcard reveal">
-        <div class="q"><i>&#10007;</i> "My team repeats the same 10 answers all day."</div>
-        <p>Price, timings, location, availability, documents required. Hours of skilled time burned on questions a script could answer.</p>
-        <div class="fix"><b>&#10003; Fixed:</b> feed it your brochure or website once &#8212; it answers from your material, word-perfect, every time.</div>
-      </div>
-      <div class="pcard reveal">
-        <div class="q"><i>&#10007;</i> "Half our appointments no-show."</div>
-        <p>Nobody has time to ring every booking the day before, so slots sit empty and the calendar quietly leaks revenue.</p>
-        <div class="fix"><b>&#10003; Fixed:</b> automated reminder and confirmation calls, with reschedules captured straight into your contact list.</div>
-      </div>
-      <div class="pcard reveal">
-        <div class="q"><i>&#10007;</i> "We have 5,000 old leads doing nothing."</div>
-        <p>Your database is an asset rotting in a spreadsheet, because calling all of them would take a team weeks.</p>
-        <div class="fix"><b>&#10003; Fixed:</b> upload the list, launch a campaign, and let the agent work the whole database in parallel.</div>
-      </div>
-      <div class="pcard reveal">
-        <div class="q"><i>&#10007;</i> "Our customers speak Hindi, we answer in English."</div>
-        <p>Rapport dies the moment a caller has to switch language to be understood, and the conversion dies with it.</p>
-        <div class="fix"><b>&#10003; Fixed:</b> 90+ languages with mid-call switching &#8212; it hears Hindi, it replies in Hindi.</div>
-      </div>
-      <div class="pcard reveal">
-        <div class="q"><i>&#10007;</i> "I have no idea what happens on our calls."</div>
-        <p>No recordings, no notes, no pattern. You cannot coach what you cannot see, and objections repeat forever.</p>
-        <div class="fix"><b>&#10003; Fixed:</b> every call transcribed, scored for sentiment and outcome, with coaching insights and trends.</div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- ========== BUILD AN AGENT ========== -->
-<section class="pad" id="build" style="background:linear-gradient(180deg,transparent,rgba(255,122,24,.045),transparent)">
-  <div class="wrap">
-    <div class="center reveal">
-      <div class="eyebrow">Agent creation, automated</div>
-      <h2>Describe your business. Get a working agent.</h2>
-      <p class="sub" style="margin-top:14px">No scripts to code, no flowcharts to draw. Tell it what you do and who it should talk to &#8212; it writes the greeting, the qualifying questions, the objection handling and the booking logic for you.</p>
-    </div>
-    <div class="builder">
-      <div class="bpane reveal">
-        <h4>You type this</h4>
-        <div class="bin"><span id="btype"></span><span class="caret"></span></div>
-        <p style="color:var(--muted);font-size:.82rem;margin-top:12px">One sentence is genuinely enough. You can refine any part afterwards in Agent Studio.</p>
-      </div>
-      <div class="bpane reveal">
-        <h4>It builds this, instantly</h4>
-        <div id="brows">
-          <div class="brow"><span>Agent name</span><span id="b0">&#8212;</span></div>
-          <div class="brow"><span>Voice</span><span id="b1">&#8212;</span></div>
-          <div class="brow"><span>Languages</span><span id="b2">&#8212;</span></div>
-          <div class="brow"><span>Opening line</span><span id="b3">&#8212;</span></div>
-          <div class="brow"><span>Qualifying questions</span><span id="b4">&#8212;</span></div>
-          <div class="brow"><span>Booking + follow-up</span><span id="b5">&#8212;</span></div>
+    <div class="pgrid reveal">
+      <div class="pcard">
+        <div>
+          <div class="pcard-q">"We call website leads back the next morning."</div>
+          <p class="pcard-p">By morning, prospects have already spoken to competitors. Human teams cannot answer at 11 p.m.</p>
         </div>
-        <div class="bdone" id="bdone">&#10003; Agent ready &#8212; place a test call now</div>
+        <div class="pcard-fix"><b>Fixed:</b> Trigger an AI call via dashboard or REST API seconds after a form submission &mdash; day or night.</div>
       </div>
-    </div>
-    <div class="center" style="margin-top:34px">
-      <a class="btn primary lg" href="/app#signup">Try it free &#8212; no card needed</a>
+
+      <div class="pcard">
+        <div>
+          <div class="pcard-q">"Our team repeats the same 10 answers all day."</div>
+          <p class="pcard-p">Pricing, timings, locations, eligibility, and documents consume hours of skilled staff time.</p>
+        </div>
+        <div class="pcard-fix"><b>Fixed:</b> Upload PDFs, paste text, or attach your website URL to the Knowledge Base for word-accurate answers.</div>
+      </div>
+
+      <div class="pcard">
+        <div>
+          <div class="pcard-q">"Half of our booked appointments no-show."</div>
+          <p class="pcard-p">Manual confirmation calls rarely happen at scale, leaving calendars and clinics with empty slots.</p>
+        </div>
+        <div class="pcard-fix"><b>Fixed:</b> Automated reminder calls and follow-up queues capture confirmations and reschedules into your CRM.</div>
+      </div>
+
+      <div class="pcard">
+        <div>
+          <div class="pcard-q">"We have 5,000 old leads sitting in a CSV."</div>
+          <p class="pcard-p">Re-engaging dormant databases manually takes weeks of cold dialing and burns out sales teams.</p>
+        </div>
+        <div class="pcard-fix"><b>Fixed:</b> Upload your list to Bulk Campaigns, respect your DNC blocklist automatically, and dial in parallel.</div>
+      </div>
+
+      <div class="pcard">
+        <div>
+          <div class="pcard-q">"Customers speak Hindi, our scripts are English."</div>
+          <p class="pcard-p">Conversion drops the moment a caller struggles to be understood in their preferred language.</p>
+        </div>
+        <div class="pcard-fix"><b>Fixed:</b> 90+ languages with mid-call detection and switching across Indian and global languages.</div>
+      </div>
+
+      <div class="pcard">
+        <div>
+          <div class="pcard-q">"We have no visibility into what happens on calls."</div>
+          <p class="pcard-p">Without recordings or structured transcripts, objections repeat and teams cannot coach effectively.</p>
+        </div>
+        <div class="pcard-fix"><b>Fixed:</b> Every call includes full audio playback, verbatim transcript, sentiment score, and AI coaching tips.</div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ========== CAPABILITIES ========== -->
-<section class="pad" id="capabilities">
+<!-- Capabilities Suite -->
+<section class="pad" id="capabilities" style="padding-top:24px">
   <div class="wrap">
     <div class="center reveal">
-      <div class="eyebrow">One platform, the whole calling operation</div>
-      <h2>Everything you need, already built</h2>
-      <p class="sub" style="margin-top:14px">Not a demo toy. A complete calling operation &#8212; build, launch, run and improve &#8212; all inside one dashboard under your own brand.</p>
+      <div class="eyebrow">The Complete Calling Stack</div>
+      <h2 class="sec-title">Powerful underneath. <span class="serif" style="font-style:italic">Simple on the surface.</span></h2>
+      <p class="sec-sub">31 integrated capabilities organised around your role &mdash; from voice design and telephony to CRM, compliance, and developer APIs.</p>
     </div>
 
-    <div class="tabs reveal">
-      <button class="tab on" data-p="p1">Build the agent</button>
-      <button class="tab" data-p="p2">Get it calling</button>
-      <button class="tab" data-p="p3">Run the operation</button>
-      <button class="tab" data-p="p4">Improve and scale</button>
+    <div class="suite-tabs reveal">
+      <button class="suite-tab on" data-p="p1">Agent Studio &amp; AI</button>
+      <button class="suite-tab" data-p="p2">Telephony &amp; Web Widget</button>
+      <button class="suite-tab" data-p="p3">Operations &amp; CRM</button>
+      <button class="suite-tab" data-p="p4">Personalised Workspace</button>
     </div>
 
     <div class="cgrid" id="p1">
-      <div class="cap"><span class="ic">&#127908;</span><b>Agent Studio</b><p>Name, greeting, purpose and training sections &#8212; written in plain English, no code anywhere.</p></div>
-      <div class="cap"><span class="ic">&#127911;</span><b>1000+ voices, previewable</b><p>Search by accent, gender or style and hear a sample before you pick. Indian, British, American and more.</p></div>
-      <div class="cap"><span class="ic">&#127757;</span><b>90+ languages</b><p>Pick several at once. The agent detects the caller's language and switches mid-sentence.</p></div>
-      <div class="cap"><span class="ic">&#128218;</span><b>Knowledge base</b><p>Upload a brochure, price list or paste your website. The agent answers from your real material.</p></div>
-      <div class="cap"><span class="ic">&#9733;</span><b>Industry templates</b><p>Start from a proven setup for your vertical instead of a blank page.</p></div>
-      <div class="cap"><span class="ic">&#129514;</span><b>Test before you dial</b><p>Simulate full conversations, spot weak answers, and let AI enhance your prompt in one click.</p></div>
-      <div class="cap"><span class="ic">&#128220;</span><b>Versions and rollback</b><p>Every change saved. Compare versions and restore a previous agent instantly if something regresses.</p></div>
-      <div class="cap"><span class="ic">&#128172;</span><b>Choose the brain and the ears</b><p>Pick your language model and your transcription engine per agent for accuracy or cost.</p></div>
-      <div class="cap"><span class="ic">&#9203;</span><b>Speed and tone control</b><p>Tune speaking speed and personality so the agent matches how your brand actually sounds.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#9998;</span><span class="cap-tag">Studio</span></div><h3>Agent Studio</h3><p>Configure agent name, welcome greeting, conversational sections, and tone in plain English &mdash; zero flowcharts or code required.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#127908;</span><span class="cap-tag">1,000+ Voices</span></div><h3>Multi-Accent Voice Library</h3><p>Preview and select from 1,000+ voices across Indian, British, American, and global accents, with speaking speed control.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#127757;</span><span class="cap-tag">90+ Languages</span></div><h3>Mid-Call Language Switching</h3><p>Enable multiple languages per agent. It detects what the caller speaks and responds naturally in the same language.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#9636;</span><span class="cap-tag">RAG</span></div><h3>Multi-Format Knowledge Base</h3><p>Upload PDF brochures, paste FAQ text, or index your website URL so agents answer accurately from your real business material.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#129514;</span><span class="cap-tag">QA Lab</span></div><h3>Simulations &amp; AI Prompt Tuning</h3><p>Run automated test conversations before dialing real customers and refine prompts with 1-click AI prompt enhancement.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#128220;</span><span class="cap-tag">DevOps</span></div><h3>Version History &amp; Rollback</h3><p>Snapshot agent instructions, inspect diffs between iterations, and restore a previous working version in one click.</p></div>
     </div>
 
     <div class="cgrid panel-hide" id="p2">
-      <div class="cap"><span class="ic">&#128222;</span><b>Get an Indian number</b><p>Request a 79- or 94-series Indian mobile number from the dashboard; we provision it and attach it to your agent, usually within one business day.</p></div>
-      <div class="cap"><span class="ic">&#128228;</span><b>Bring your own number</b><p>Already on Twilio, Exotel or SIP? Import it free and keep the number your customers know.</p></div>
-      <div class="cap"><span class="ic">&#9742;</span><b>Place a call instantly</b><p>Type a number, hit dial, and listen to your agent handle a real conversation in seconds.</p></div>
-      <div class="cap"><span class="ic">&#127760;</span><b>Web voice widget</b><p>Drop a snippet on your site so visitors talk to your agent from the browser &#8212; no phone call needed.</p></div>
-      <div class="cap"><span class="ic">&#128266;</span><b>Bulk campaigns</b><p>Upload a list and run the whole database in parallel, with pacing and per-contact outcomes.</p></div>
-      <div class="cap"><span class="ic">&#128100;</span><b>Inbound answering</b><p>Point your number at the agent and it picks up every incoming call, day or night.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#9742;</span><span class="cap-tag">Indian DIDs</span></div><h3>Indian Virtual Numbers</h3><p>Request a dedicated Indian phone number right inside the dashboard &mdash; we provision and attach it directly to your agent.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#128228;</span><span class="cap-tag">BYO Trunk</span></div><h3>Twilio, Exotel &amp; SIP Import</h3><p>Already own business numbers? Import your existing Twilio, Exotel, or SIP trunks free and keep your caller ID.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#8694;</span><span class="cap-tag">Scale</span></div><h3>Bulk Outbound Campaigns</h3><p>Upload contact lists and run parallel outbound campaigns with live progress bars, pacing, and per-contact outcomes.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#127760;</span><span class="cap-tag">Web SDK</span></div><h3>Embeddable Web Voice Widget</h3><p>Add one script tag (<code>omni-widget.js</code>) to your website so visitors talk to your AI agent straight from their browser.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#9990;</span><span class="cap-tag">Instant Dial</span></div><h3>Direct Call Dispatcher</h3><p>Enter any number with country code, pass optional custom call context, and dispatch an outbound AI call in seconds.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#9673;</span><span class="cap-tag">24/7</span></div><h3>Inbound Answering</h3><p>Route your business number to an agent so every incoming customer call is answered immediately, even at midnight.</p></div>
     </div>
 
     <div class="cgrid panel-hide" id="p3">
-      <div class="cap"><span class="ic">&#9673;</span><b>Live call monitoring</b><p>Watch conversations as they happen, with the transcript streaming in real time.</p></div>
-      <div class="cap"><span class="ic">&#9636;</span><b>Call logs and recordings</b><p>Every call stored with full transcript and audio, searchable whenever you need proof or detail.</p></div>
-      <div class="cap"><span class="ic">&#128100;</span><b>Contacts and CRM</b><p>Callers captured automatically with their details, history and status in one place.</p></div>
-      <div class="cap"><span class="ic">&#9873;</span><b>Follow-ups and reminders</b><p>The agent flags who needs a callback and when, so nothing slips through the cracks.</p></div>
-      <div class="cap"><span class="ic">&#128683;</span><b>Do-not-call list</b><p>Blocklist numbers permanently and stay on the right side of consent and compliance.</p></div>
-      <div class="cap"><span class="ic">&#9200;</span><b>Reminders</b><p>Schedule callbacks and tasks so the next action on a deal never depends on memory.</p></div>
-      <div class="cap"><span class="ic">&#128269;</span><b>Contact 360 lookup</b><p>Search any number and see its entire history &#8212; every call, outcome and recording in one timeline.</p></div>
-      <div class="cap"><span class="ic">&#8681;</span><b>Export everything</b><p>Pull calls, contacts and outcomes out to CSV for your own reporting or CRM at any time.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#128202;</span><span class="cap-tag">Real-Time</span></div><h3>Live Call Monitor</h3><p>Watch active concurrent calls as they happen with live duration and real-time conversation visibility.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#8801;</span><span class="cap-tag">Audit Trail</span></div><h3>Call Logs, Transcripts &amp; Audio</h3><p>Every conversation is stored with playable audio recordings, verbatim transcripts, AI summaries, and sentiment scores.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#128101;</span><span class="cap-tag">CRM</span></div><h3>Contacts, Follow-Ups &amp; Reminders</h3><p>Manage contacts via CSV import or API, track scheduled callbacks, and inspect full lifetime call history with Contact 360.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#128683;</span><span class="cap-tag">Compliance</span></div><h3>Do-Not-Call (DNC) Guard</h3><p>Maintain a suppression blocklist that automatically prevents dialing opted-out numbers in both direct calls and campaigns.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#128172;</span><span class="cap-tag">Messaging</span></div><h3>WhatsApp Call Summaries</h3><p>Send structured post-call AI summaries directly to the customer's number via WhatsApp Cloud API integration.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#128190;</span><span class="cap-tag">Data</span></div><h3>CSV &amp; JSON Export Center</h3><p>Export call logs, transcripts, contacts, and outcomes cleanly for external BI tools or executive reporting anytime.</p></div>
     </div>
 
     <div class="cgrid panel-hide" id="p4">
-      <div class="cap"><span class="ic">&#128202;</span><b>Call analytics</b><p>Outcomes, durations, connection rates and sentiment scored on every single conversation.</p></div>
-      <div class="cap"><span class="ic">&#128161;</span><b>AI coaching</b><p>It reads your calls and tells you which objections are losing deals and what to change.</p></div>
-      <div class="cap"><span class="ic">&#128200;</span><b>Trends over time</b><p>See whether this week actually beat last week, across volume, sentiment and conversion.</p></div>
-      <div class="cap"><span class="ic">&#127942;</span><b>Leaderboard</b><p>Compare agents and campaigns side by side to find what is genuinely working.</p></div>
-      <div class="cap"><span class="ic">&#9636;</span><b>Command-centre dashboard</b><p>Live KPIs the moment you log in &#8212; calls today, connect rate, follow-ups due and reminders.</p></div>
-      <div class="cap"><span class="ic">&#9881;</span><b>WhatsApp summaries and API</b><p>Send a caller the AI summary of their call on WhatsApp in one click, and pull calls and contacts into your own systems through the API.</p></div>
-      <div class="cap"><span class="ic">&#128274;</span><b>Multi-client isolation</b><p>Run many clients from one platform with data strictly separated per account.</p></div>
-      <div class="cap"><span class="ic">&#128179;</span><b>Transparent billing</b><p>Prepaid minutes, per-account rates, live balance and full purchase history. No surprise invoices.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#9703;</span><span class="cap-tag">Personalised</span></div><h3>6 Role-Tailored Personas</h3><p>Switch effortlessly between Sales, Call Center, Executive, SMB Founder, Agency, and Developer command centers.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#8862;</span><span class="cap-tag">Catalogue</span></div><h3>Central 31-Tool Directory</h3><p>Search, filter by role or category, favorite, and pin only the tools your team actually uses every day.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#128640;</span><span class="cap-tag">Onboarding</span></div><h3>5-Step Discovery Wizard</h3><p>Progressive onboarding discovers your industry, volume, and priorities to auto-generate your ideal dashboard layout.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#129302;</span><span class="cap-tag">AI Insights</span></div><h3>AI Coaching &amp; Objections</h3><p>Automatically surfaces recurring customer objections and recommends exact script improvements to lift conversions.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#127942;</span><span class="cap-tag">Metrics</span></div><h3>Leaderboard &amp; Trends</h3><p>Compare voice agents side-by-side by connect rate and sentiment, and track multi-day volume trajectories.</p></div>
+      <div class="cap"><div class="cap-top"><span class="cap-ico">&#9881;</span><span class="cap-tag">Governance</span></div><h3>4-Level Configuration Hierarchy</h3><p>Org-wide admin controls, workspace presets, individual widget customization, and strict backend RBAC enforcement.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ========== INDUSTRIES ========== -->
-<section class="pad" id="usecases" style="background:linear-gradient(180deg,transparent,rgba(255,122,24,.04),transparent)">
+<!-- Instant Agent Builder Demo -->
+<section class="pad builder-sec" id="build">
   <div class="wrap">
     <div class="center reveal">
-      <div class="eyebrow">Problem-specific, not generic</div>
-      <h2>Built for the calls your industry actually makes</h2>
-      <p class="sub" style="margin-top:14px">Same platform, different job. Pick the problem that is costing you money and the agent is shaped around it.</p>
+      <div class="eyebrow">Zero-Code Agent Creation</div>
+      <h2 class="sec-title">Describe your business. Get a live agent.</h2>
+      <p class="sec-sub">Write one plain-English sentence about what you do. MNB Omni Caller structures the persona, voice, languages, qualifying flow, and booking logic.</p>
     </div>
-    <div class="igrid">
-      <div class="ind reveal"><span class="ic">&#127968;</span><b>Real estate</b><div class="pain">"Enquiries come in at midnight and go cold by morning."</div><p>Calls every new enquiry in seconds, qualifies budget, location and timeline, and hands your team the site-visit request with the call summary.</p></div>
-      <div class="ind reveal"><span class="ic">&#127973;</span><b>Clinics and healthcare</b><div class="pain">"Reception cannot answer and treat patients at once."</div><p>Answers appointment, timing and procedure questions, books and reschedules, and rings patients the day before to cut no-shows.</p></div>
-      <div class="ind reveal"><span class="ic">&#127891;</span><b>Education and coaching</b><div class="pain">"Hundreds of admission enquiries, five counsellors."</div><p>Handles course, fee and eligibility questions in the student's own language, then routes serious applicants to a counsellor.</p></div>
-      <div class="ind reveal"><span class="ic">&#128717;</span><b>Retail and e-commerce</b><div class="pain">"Order status calls swallow the whole support day."</div><p>Answers order, return and stock queries around the clock, and calls back abandoned carts before they forget you.</p></div>
-      <div class="ind reveal"><span class="ic">&#128179;</span><b>Finance and insurance</b><div class="pain">"Renewals lapse because nobody chased them."</div><p>Chases renewals and premium reminders, pre-qualifies applicants on documents and eligibility, and logs every word for audit.</p></div>
-      <div class="ind reveal"><span class="ic">&#128295;</span><b>Services and field teams</b><div class="pain">"We miss jobs while we are on site."</div><p>Picks up when your hands are full, captures the job details and address, and schedules the visit without you touching the phone.</p></div>
-    </div>
-  </div>
-</section>
 
-<!-- ========== HOW ========== -->
-<section class="pad" id="how">
-  <div class="wrap">
-    <div class="center reveal">
-      <div class="eyebrow">From sign-up to live calls</div>
-      <h2>Five steps. One afternoon.</h2>
+    <div class="builder reveal">
+      <div class="bpane">
+        <h4>1. You describe your goal</h4>
+        <div class="bin"><span id="btype"></span><span class="caret"></span></div>
+        <p style="color:var(--muted);font-size:.82rem;margin-top:12px">Refine any section, attach PDFs, or test in the browser anytime inside Agent Studio.</p>
+      </div>
+      <div class="bpane">
+        <h4>2. Configured instantly</h4>
+        <div id="brows">
+          <div class="brow"><span>Agent name</span><span id="b0">&mdash;</span></div>
+          <div class="brow"><span>Voice profile</span><span id="b1">&mdash;</span></div>
+          <div class="brow"><span>Languages</span><span id="b2">&mdash;</span></div>
+          <div class="brow"><span>Opening line</span><span id="b3">&mdash;</span></div>
+          <div class="brow"><span>Qualification</span><span id="b4">&mdash;</span></div>
+          <div class="brow"><span>Next action</span><span id="b5">&mdash;</span></div>
+        </div>
+        <div class="bdone" id="bdone">&#10003; Agent ready &mdash; place a test call or embed on your site</div>
+      </div>
     </div>
-    <div class="steps">
-      <div class="step reveal"><b>Create your account</b><p>Sign up free in under a minute. No card, no sales call to sit through.</p></div>
-      <div class="step reveal"><b>Describe your business</b><p>One sentence. The agent, greeting and questions are written for you automatically.</p></div>
-      <div class="step reveal"><b>Add your knowledge</b><p>Upload a brochure or paste your site so it answers from your real information.</p></div>
-      <div class="step reveal"><b>Get an Indian number</b><p>Request one from the dashboard or import the number you already own, free.</p></div>
-      <div class="step reveal"><b>Go live and watch</b><p>Place a test call, then let it run. Every conversation is logged and analyzed.</p></div>
+
+    <div class="center" style="margin-top:34px">
+      <a class="btn primary lg" href="/app#getstarted">Launch Onboarding Wizard &rarr;</a>
     </div>
   </div>
 </section>
@@ -493,81 +1199,259 @@ footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;jus
 </section>
 <!-- connectors:end -->
 
-<!-- ========== PRICING ========== -->
-<section class="pad" id="pricing" style="background:linear-gradient(180deg,transparent,rgba(255,122,24,.05),transparent)">
+<!-- Dark Contrast Enterprise & Developer API Section -->
+<section class="dark-band" id="developers">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow" style="color:var(--accent-bright)">Developers &amp; Enterprise Architecture</div>
+      <h2 class="sec-title" style="color:#fff">Built for production APIs, webhooks &amp; strict isolation.</h2>
+      <p class="sec-sub">Integrate AI voice calling directly into your CRM, lead forms, or backend with our REST API v1, scoped 256-bit keys, and embeddable web widget.</p>
+    </div>
+
+    <div class="dev-grid">
+      <div class="dev-pillars reveal">
+        <div class="dev-pillar">
+          <h3>Scoped 256-bit API Keys &amp; Rotation</h3>
+          <p>Create keys with granular scopes (<code>calls:read</code>, <code>calls:write</code>, <code>agents:read</code>, <code>contacts:read</code>) and rotate with zero-downtime overlap windows.</p>
+        </div>
+        <div class="dev-pillar">
+          <h3>Multi-Tenant Data Isolation</h3>
+          <p>Every agent, call log, audio recording, knowledge document, and API key is strictly scoped to its owning account &mdash; verified at the backend layer.</p>
+        </div>
+        <div class="dev-pillar">
+          <h3>WhatsApp Summaries, Recordings &amp; CSV Export</h3>
+          <p>Send post-call AI summaries to callers via WhatsApp Cloud API, stream full call audio recordings, and export structured data to CSV/JSON anytime.</p>
+        </div>
+        <div class="dev-pillar">
+          <h3>OpenAPI 3.0.3 Specification</h3>
+          <p>Explore every endpoint, schema, and error code in our live OpenAPI spec at <a href="/api/v1-openapi.json" target="_blank" style="color:var(--accent-bright);text-decoration:underline">/api/v1-openapi.json</a>.</p>
+        </div>
+      </div>
+
+      <div class="code-card reveal">
+        <div class="code-head">
+          <div class="code-tabs">
+            <button class="code-tab on" data-code="curl">cURL (Dispatch Call)</button>
+            <button class="code-tab" data-code="node">Node.js</button>
+            <button class="code-tab" data-code="widget">Web Widget</button>
+          </div>
+          <span style="font-size:.72rem;color:var(--dark-muted)">REST API v1</span>
+        </div>
+<pre class="code-body" id="code-curl">curl -X POST https://omni.mnbresearch.com/api/v1/calls \
+  -H "Authorization: Bearer mnb_sk_your_scoped_api_key" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "agent_id": 1042,
+    "to_number": "+919876543210",
+    "call_context": {
+      "lead_name": "Aarav Sharma",
+      "source": "Website Demo Form"
+    }
+  }'</pre>
+<pre class="code-body hide" id="code-node">const res = await fetch("https://omni.mnbresearch.com/api/v1/calls", {
+  method: "POST",
+  headers: {
+    "Authorization": `Bearer ${process.env.MNB_API_KEY}`,
+    "Content-Type": "application/json"
+  },
+  body: JSON.stringify({
+    agent_id: 1042,
+    to_number: "+919876543210",
+    call_context: { lead_name: "Aarav Sharma", plan: "Enterprise" }
+  })
+});
+const { data } = await res.json();</pre>
+<pre class="code-body hide" id="code-widget">&lt;!-- Embed live browser voice calling on any webpage --&gt;
+&lt;script
+  src="https://omni.mnbresearch.com/omni-widget.js"
+  data-widget-key="your_public_widget_key"
+  async&gt;
+&lt;/script&gt;</pre>
+        <div class="code-foot">
+          <span>Base URL: <code>https://omni.mnbresearch.com/api/v1</code></span>
+          <a href="/api/v1-openapi.json" target="_blank" rel="noopener">View OpenAPI Spec &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Industries -->
+<section class="pad" id="usecases">
   <div class="wrap">
     <div class="center reveal">
-      <div class="eyebrow">Simple, honest pricing</div>
-      <h2>Pay for talk time. Nothing else.</h2>
-      <p class="sub" style="margin-top:14px">No seat fees, no setup fees, no annual lock-in. Top up, and your minutes are there when you need them.</p>
+      <div class="eyebrow">Industry Workflows</div>
+      <h2 class="sec-title">Shaped around the calls your business makes.</h2>
+      <p class="sec-sub">Start with ready-made vertical blueprints or tailor every prompt, knowledge file, and follow-up cadence to your workflow.</p>
     </div>
-    <div class="pricebox reveal">
-      <div class="amt grad-text">&#8377;12<span style="font-size:1.1rem;font-weight:600">/min</span></div>
-      <div class="per">billed per minute of actual conversation</div>
-      <div class="plist">
-        <div><i>&#10003;</i> Unlimited agents &#8212; build as many as you need</div>
-        <div><i>&#10003;</i> All 1000+ voices and 90+ languages included</div>
-        <div><i>&#10003;</i> Knowledge base, campaigns, analytics and CRM included</div>
-        <div><i>&#10003;</i> Web voice widget and call recordings included</div>
-        <div><i>&#10003;</i> Import your existing number free</div>
-        <div><i>&#10003;</i> Indian numbers available to purchase in-dashboard</div>
+
+    <div class="igrid reveal">
+      <div class="ind">
+        <div class="ind-head"><span class="ind-ico">&#127968;</span><h3>Real Estate</h3></div>
+        <div class="ind-pain">"Midnight enquiries go cold by morning."</div>
+        <p>Calls new property leads within seconds, qualifies budget, BHK preference, and location, and schedules site visits automatically.</p>
       </div>
-      <a class="btn primary lg" href="/app#signup" style="width:100%">Get started free</a>
-      <p style="color:var(--muted);font-size:.82rem;margin-top:14px">Minimum top-up &#8377;600 &#183; balance never expires while your account is active</p>
+      <div class="ind">
+        <div class="ind-head"><span class="ind-ico">&#127973;</span><h3>Clinics &amp; Healthcare</h3></div>
+        <div class="ind-pain">"Front desks can't answer every call."</div>
+        <p>Answers procedure, timing, and pricing questions from your clinic FAQ, books slots, and places day-before reminder calls to cut no-shows.</p>
+      </div>
+      <div class="ind">
+        <div class="ind-head"><span class="ind-ico">&#127891;</span><h3>Education &amp; EdTech</h3></div>
+        <div class="ind-pain">"Hundreds of enquiries, limited counsellors."</div>
+        <p>Handles course, fee, and eligibility questions in Hindi, English, and regional languages before routing qualified applicants.</p>
+      </div>
+      <div class="ind">
+        <div class="ind-head"><span class="ind-ico">&#128717;</span><h3>Retail &amp; E-Commerce</h3></div>
+        <div class="ind-pain">"COD confirmations &amp; order calls pile up."</div>
+        <p>Confirms cash-on-delivery orders, answers return and shipping queries 24/7, and follows up on abandoned carts.</p>
+      </div>
+      <div class="ind">
+        <div class="ind-head"><span class="ind-ico">&#128179;</span><h3>Finance &amp; Insurance</h3></div>
+        <div class="ind-pain">"Renewals lapse without timely follow-up."</div>
+        <p>Runs policy renewal reminders, pre-qualifies loan applicants on required documents, and preserves full transcripts for audit.</p>
+      </div>
+      <div class="ind">
+        <div class="ind-head"><span class="ind-ico">&#128295;</span><h3>Field &amp; Local Services</h3></div>
+        <div class="ind-pain">"Missed calls while your team is on site."</div>
+        <p>Picks up every inbound call when hands are full, captures job address and urgency, and logs the callback into your CRM.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ========== FAQ ========== -->
+<!-- 5 Steps -->
+<section class="pad" id="how" style="padding-top:12px">
+  <div class="wrap">
+    <div class="center reveal">
+      <div class="eyebrow">Go Live Fast</div>
+      <h2 class="sec-title">Five steps. One afternoon.</h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><div class="step-num">1</div><h3>Create account</h3><p>Sign up free in under a minute. No credit card or sales gatekeeping.</p></div>
+      <div class="step"><div class="step-num">2</div><h3>Pick your role</h3><p>Complete our 5-step onboarding wizard to tailor your workspace and tools.</p></div>
+      <div class="step"><div class="step-num">3</div><h3>Train your agent</h3><p>Choose a voice, languages, and upload your PDF brochure or website URL.</p></div>
+      <div class="step"><div class="step-num">4</div><h3>Connect a number</h3><p>Provision an Indian number in-app or import your Twilio, Exotel, or SIP trunk free.</p></div>
+      <div class="step"><div class="step-num">5</div><h3>Launch &amp; monitor</h3><p>Place a test call, run bulk campaigns, and review transcripts &amp; AI coaching.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing & MNB Research Ecosystem -->
+<section class="pad pricing-sec" id="pricing">
+  <div class="wrap">
+    <div class="center reveal">
+      <div class="eyebrow">Transparent Pay-As-You-Go Pricing</div>
+      <h2 class="sec-title">Pay only for connected talk time.</h2>
+      <p class="sec-sub">No per-seat licenses, no platform fee, no annual lock-in. Every feature is unlocked from day one.</p>
+    </div>
+
+    <div class="price-grid reveal">
+      <div class="pricebox">
+        <div>
+          <div class="price-amt">&#8377;12<span> / min</span></div>
+          <div class="price-per">Billed per minute of actual conversation</div>
+          <div class="plist">
+            <div><i>&#10003;</i> Unlimited voice agents &amp; version history</div>
+            <div><i>&#10003;</i> All 1,000+ voices &amp; 90+ languages included</div>
+            <div><i>&#10003;</i> Knowledge Base (PDF, text, URL) included</div>
+            <div><i>&#10003;</i> Bulk campaigns, CRM, DNC &amp; call recordings</div>
+            <div><i>&#10003;</i> Web Voice Widget &amp; REST API v1 included</div>
+            <div><i>&#10003;</i> Bring your own Twilio / Exotel / SIP number free</div>
+          </div>
+        </div>
+        <div>
+          <a class="btn accent lg" href="/app#signup" style="width:100%">Start building free &rarr;</a>
+          <p style="text-align:center;color:var(--muted);font-size:.8rem;margin-top:12px">Minimum wallet top-up &#8377;600 via Cashfree (UPI, Cards, NetBanking) &middot; Balance never expires while active</p>
+        </div>
+      </div>
+
+      <div class="price-side">
+        <div>
+          <div class="eyebrow" style="color:var(--accent-bright)">The MNB Research Platform</div>
+          <h3>Part of the MNB Research AI &amp; Enterprise Suite.</h3>
+          <p>MNB Omni Caller is engineered and operated by <strong style="color:#fff">MNB Research</strong> (Abrobot Technologies Private Limited) &mdash; building practical, high-reliability AI software for Indian and global businesses.</p>
+        </div>
+
+        <div class="mnb-callout">
+          <div class="mnb-callout-title">Explore MNB Research</div>
+          <p>Discover our broader suite of AI products, enterprise automation platforms, and company background on the official MNB Research website.</p>
+          <a href="https://www.mnbresearch.com" target="_blank" rel="noopener">Visit www.mnbresearch.com &#8599;</a>
+          <br>
+          <a href="https://www.mnbresearch.com/mnb-omni-caller" target="_blank" rel="noopener" style="margin-top:6px;color:var(--accent-bright)">MNB Omni Caller Product Page &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
 <section class="pad" id="faq">
   <div class="wrap">
-    <div class="center reveal"><div class="eyebrow">Questions</div><h2>Frequently asked</h2></div>
-    <div class="faq">
-      <details class="reveal"><summary>Will callers know it is an AI?</summary><p>It sounds genuinely human &#8212; natural pauses, interruption handling and real emotion in the voice. Many callers do not notice. We still recommend being upfront where your industry or local regulation expects it, and the agent can be told to disclose it.</p></details>
-      <details class="reveal"><summary>How long does it take to go live?</summary><p>Most people have a working agent in under ten minutes and a real test call placed the same afternoon. Buying an Indian number is the only step that can take longer, since it needs KYC.</p></details>
-      <details class="reveal"><summary>Do I need a phone number to try it?</summary><p>No. You can talk to your agent from the browser using the web voice widget, or place a test call to your own mobile. Buy or import a number only when you are ready to go live.</p></details>
-      <details class="reveal"><summary>Can it really handle Hindi and English in one call?</summary><p>Yes. Select both languages and the agent detects what the caller is speaking and switches mid-conversation &#8212; including most major Indian languages.</p></details>
-      <details class="reveal"><summary>What happens if it does not know an answer?</summary><p>It says so honestly rather than inventing something, and hands off to a human or takes a callback request &#8212; exactly as you instruct it in the training sections.</p></details>
-      <details class="reveal"><summary>Is my data kept separate from other clients?</summary><p>Yes. Every account is isolated, agents and call data are scoped to their owner, and nothing is shared across accounts.</p></details>
-      <details class="reveal"><summary>Can I run this for my own clients under my brand?</summary><p>That is exactly what it is built for. Run multiple client accounts from one platform, set your own per-minute rate for each, and keep your branding throughout.</p></details>
-      <details class="reveal"><summary>What do I actually pay for?</summary><p>Only connected talk time, at &#8377;12 per minute. Building agents, testing, the knowledge base, analytics and the dashboard cost nothing extra.</p></details>
+    <div class="center reveal">
+      <div class="eyebrow">Frequently Asked Questions</div>
+      <h2 class="sec-title">Clear answers before you start.</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>How quickly can I test an agent?</summary><p>In under ten minutes. Sign up free, describe your business, and either talk to your agent directly in the browser using the Web Voice Widget or place a test call to your own mobile phone.</p></details>
+      <details><summary>Can one agent speak both Hindi and English in the same call?</summary><p>Yes. Select multiple languages (from 90+ supported languages) in Agent Studio and the agent detects what the caller speaks and switches mid-conversation.</p></details>
+      <details><summary>Can I use my existing Twilio, Exotel, or SIP phone number?</summary><p>Yes. You can import your existing Twilio, Exotel, or SIP numbers for free inside the Phone Numbers view, or request a dedicated Indian virtual number directly in-dashboard.</p></details>
+      <details><summary>How does pricing work?</summary><p>You pay &#8377;12 per minute of connected talk time. Minimum top-up is &#8377;600 via Cashfree checkout. Building agents, testing simulations, uploading knowledge documents, analytics, and API access carry zero extra platform fees.</p></details>
+      <details><summary>Is my customer and call data isolated from other accounts?</summary><p>Yes. Every organization's agents, call logs, audio recordings, knowledge base documents, contacts, and API keys are strictly scoped to their account.</p></details>
+      <details><summary>Can I integrate Omni Caller with my CRM or website?</summary><p>Yes. Use our scoped REST API v1 (<code>/api/v1/calls</code>), WhatsApp call summaries, CSV/JSON export, or drop our lightweight <code>omni-widget.js</code> script onto your website.</p></details>
     </div>
   </div>
 </section>
 
-<!-- ========== FINAL CTA ========== -->
+<!-- Final CTA -->
 <section class="final">
   <div class="wrap reveal">
     <h2>Stop losing the calls you already paid to generate.</h2>
-    <p class="sub center" style="margin:16px auto 28px">Build your first agent free and place a real call today. If it does not sound good enough to put in front of a customer, you have lost nothing but ten minutes.</p>
+    <p class="sec-sub" style="margin:16px auto 30px">Build your first AI voice agent free and place a real test call today.</p>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-      <a class="btn primary lg" href="/app#signup">Build my agent free</a>
-      <a class="btn ghost lg" href="/contact.html">Talk to our team</a>
+      <a class="btn accent lg" href="/app#signup">Create free account &rarr;</a>
+      <a class="btn lg" href="/contact.html">Talk to our team</a>
+      <a class="btn lg" href="https://www.mnbresearch.com" target="_blank" rel="noopener">MNB Research &#8599;</a>
     </div>
   </div>
 </section>
 
+<!-- Footer -->
 <footer>
   <div class="wrap">
-    <div class="cols">
+    <div class="fcols">
       <div>
-        <a class="logo" href="/" style="margin-bottom:14px"><span class="mark">MNB</span><span>MNB Research<br><span class="lsub grad-text">Omni Caller</span></span></a>
-        <p style="max-width:320px;margin-top:12px">Human-sounding AI voice agents for modern businesses. Built and operated by MNB Research, powered by Abrobot Technologies.</p>
+        <a class="brand" href="/" style="margin-bottom:14px">
+          <span class="brand-mark" style="background:#fff;color:#111">MNB</span>
+          <span class="brand-text">
+            <span class="brand-name" style="color:#fff">MNB Omni Caller</span>
+            <span class="brand-sub" style="color:var(--dark-muted)">by MNB Research</span>
+          </span>
+        </a>
+        <p style="font-size:.86rem;line-height:1.6;max-width:290px">Enterprise AI voice agents that answer, qualify, book, and follow up 24/7. Built by MNB Research, powered by Abrobot Technologies Private Limited.</p>
       </div>
       <div>
         <h4>Product</h4>
-        <a href="/platform">Platform</a>
+        <a href="/platform">Platform Tour</a>
         <a href="/connectors">Connectors</a>
         <a href="#capabilities">Capabilities</a>
-        <a href="#how">How it works</a>
-        <a href="#pricing">Pricing</a>
-        <a href="/app">Sign in</a>
+        <a href="#usecases">Industries</a>
+        <a href="#pricing">Pricing (&#8377;12/min)</a>
+        <a href="/app">Sign in to Dashboard</a>
       </div>
       <div>
-        <h4>Company</h4>
-        <a href="https://www.mnbresearch.com" target="_blank" rel="noopener">MNB Research</a>
-        <a href="/contact.html">Contact us</a>
-        <a href="https://wa.me/919711488481" target="_blank" rel="noopener">WhatsApp</a>
+        <h4>Developers</h4>
+        <a href="#developers">REST API v1</a>
+        <a href="/api/v1-openapi.json" target="_blank" rel="noopener">OpenAPI 3.0 Spec</a>
+        <a href="/app#voicewidget">Web Voice Widget</a>
+        <a href="/llms.txt" target="_blank" rel="noopener">llms.txt</a>
+      </div>
+      <div>
+        <h4>MNB Research</h4>
+        <a href="https://www.mnbresearch.com" target="_blank" rel="noopener">MNB Research Home &#8599;</a>
+        <a href="https://www.mnbresearch.com/mnb-omni-caller" target="_blank" rel="noopener">Omni Caller Overview &#8599;</a>
+        <a href="/contact.html">Contact Us</a>
+        <a href="https://wa.me/919711488481" target="_blank" rel="noopener">WhatsApp Support</a>
         <a href="tel:+919711488481">+91 97114 88481</a>
       </div>
       <div>
@@ -577,9 +1461,9 @@ footer .bot{border-top:1px solid var(--border);padding-top:20px;display:flex;jus
         <a href="/refund.html">Refund &amp; Cancellation</a>
       </div>
     </div>
-    <div class="bot">
-      <span>&#169; <span id="yr"></span> MNB Research &#183; Omni Caller &#183; Shark Tank India featured &#183; DPIIT-recognised</span>
-      <span>Powered by <strong style="color:var(--text)">Abrobot Technologies</strong> &#183; contact@mnbresearch.com</span>
+    <div class="fbot">
+      <span>&copy; <span id="yr"></span> MNB Research &middot; Omni Caller &middot; Shark Tank India featured &middot; DPIIT-recognised</span>
+      <span>Abrobot Technologies Pvt. Ltd. &middot; contact@mnbresearch.com</span>
     </div>
   </div>
 </footer>
@@ -593,102 +1477,110 @@ async function mnbDemo(){
     location.href='/app';
   }catch(e){ location.href='/app'; }
 }
-document.getElementById('yr').textContent=new Date().getFullYear();
+document.getElementById('yr').textContent = new Date().getFullYear();
 
 /* ---------- reveal on scroll ---------- */
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold: 0.08});
+  els.forEach(function(el){ io.observe(el); });
+})();
 
 /* ---------- equaliser bars ---------- */
 (function(){
-  var w=document.getElementById('wave'); if(!w) return;
-  for(var i=0;i<26;i++){
-    var s=document.createElement('span');
-    s.style.animationDelay=(i*0.06)+'s';
-    s.style.animationDuration=(0.75+(i%5)*0.12)+'s';
+  var w = document.getElementById('wave'); if(!w) return;
+  for(var i = 0; i < 28; i++){
+    var s = document.createElement('span');
+    s.style.animationDelay = (i * 0.06) + 's';
+    s.style.animationDuration = (0.75 + (i % 5) * 0.12) + 's';
     w.appendChild(s);
   }
 })();
 
 /* ---------- hero typed headline ---------- */
 (function(){
-  var el=document.getElementById('typed'); if(!el) return;
-  var phrases=[
-    'answers every call at 2 a.m.',
-    'qualifies leads in 30 seconds.',
-    'books the appointment for you.',
-    'works through 500 leads for you.',
-    'speaks Hindi, English and 88 more.',
-    'never takes a day off.'
+  var el = document.getElementById('typed'); if(!el) return;
+  var phrases = [
+    'answer every call at 2 a.m.',
+    'qualify leads in 30 seconds.',
+    'book appointments automatically.',
+    'speak Hindi, English & 88+ more.',
+    'work 5,000 leads in parallel.'
   ];
-  var p=0,c=0,del=false;
+  var p = 0, c = 0, del = false;
   function tick(){
-    var full=phrases[p];
-    c=del?c-1:c+1;
-    el.textContent=full.slice(0,c);
-    var wait=del?38:62;
-    if(!del&&c===full.length){ del=true; wait=1900; }
-    else if(del&&c===0){ del=false; p=(p+1)%phrases.length; wait=320; }
-    setTimeout(tick,wait);
+    var full = phrases[p];
+    c = del ? c - 1 : c + 1;
+    el.textContent = full.slice(0, c);
+    var wait = del ? 34 : 56;
+    if(!del && c === full.length){ del = true; wait = 1900; }
+    else if(del && c === 0){ del = false; p = (p + 1) % phrases.length; wait = 300; }
+    setTimeout(tick, wait);
   }
   tick();
 })();
 
 /* ---------- live conversation typewriter ---------- */
 (function(){
-  var box=document.getElementById('convo'), scene=document.getElementById('scene');
+  var box = document.getElementById('convo'), scene = document.getElementById('scene');
   if(!box) return;
-  var scenes=[
-    {name:'Real estate &#183; lead follow-up', lines:[
-      ['AGENT','Hi, this is Riya from MNB Realty. You enquired about the Whitefield project &#8212; is now a good time?'],
+  var scenes = [
+    {name:'Real estate &middot; lead follow-up', lines:[
+      ['AGENT','Hi, this is Riya from MNB Realty. You enquired about the Whitefield project — is now a good time?'],
       ['CALLER','Yes, go ahead.'],
       ['AGENT','Wonderful. Are you looking at a 2BHK or 3BHK, and what budget range works for you?'],
       ['CALLER','3BHK, around 1.2 crore.'],
-      ['AGENT','That fits our B block perfectly. I can hold a site visit for Saturday 11 a.m. &#8212; shall I book it?']
+      ['AGENT','That fits our B block perfectly. I can hold a site visit for Saturday 11 a.m. — shall I book it?']
     ]},
-    {name:'Dental clinic &#183; inbound booking', lines:[
+    {name:'Dental clinic &middot; inbound booking', lines:[
       ['AGENT','Good evening, Smile Dental. How can I help you today?'],
       ['CALLER','Do you do root canals? And what do they cost?'],
       ['AGENT','We do. A single-sitting root canal starts at 6,500 rupees including the crown consultation.'],
       ['CALLER','Can I come tomorrow?'],
       ['AGENT','Dr. Mehta has 4:30 p.m. free tomorrow. May I have your name to confirm the slot?']
     ]},
-    {name:'Education &#183; admission enquiry', lines:[
+    {name:'Education &middot; Hindi/English switch', lines:[
       ['CALLER','Namaste, main data science course ke baare mein jaanna chahta hoon.'],
       ['AGENT','Bilkul! Hamara data science program 6 mahine ka hai, weekend batches ke saath. Aap abhi padh rahe hain ya job kar rahe hain?'],
       ['CALLER','Job kar raha hoon, 2 saal ka experience hai.'],
-      ['AGENT','Perfect &#8212; working professionals ke liye hi yeh batch design hua hai. Main aapko counsellor ke saath Friday 7 p.m. call set kar doon?']
+      ['AGENT','Perfect — working professionals ke liye hi yeh batch design hua hai. Main aapko counsellor ke saath Friday 7 p.m. call set kar doon?']
     ]}
   ];
-  var s=0;
-  function typeLine(who,text,cb){
-    var d=document.createElement('div');
-    d.className='bubble'+(who==='AGENT'?' agent':'');
-    var sm=document.createElement('small'); sm.textContent=who;
-    var sp=document.createElement('span');
+  var s = 0;
+  function typeLine(who, text, cb){
+    var d = document.createElement('div');
+    d.className = 'bubble' + (who === 'AGENT' ? ' agent' : '');
+    var sm = document.createElement('small'); sm.textContent = who;
+    var sp = document.createElement('span');
     d.appendChild(sm); d.appendChild(sp); box.appendChild(d);
-    var tmp=document.createElement('div'); tmp.innerHTML=text;
-    var plain=tmp.textContent||'';
-    var i=0;
+    var i = 0;
     (function step(){
-      sp.textContent=plain.slice(0,i++);
-      box.scrollTop=box.scrollHeight;
-      if(i<=plain.length) setTimeout(step,16);
-      else setTimeout(cb,620);
+      sp.textContent = text.slice(0, i++);
+      box.scrollTop = box.scrollHeight;
+      if(i <= text.length) setTimeout(step, 15);
+      else setTimeout(cb, 560);
     })();
   }
   function runScene(){
-    box.innerHTML='';
-    var sc=scenes[s];
-    if(scene) scene.innerHTML=sc.name;
-    var i=0;
+    box.innerHTML = '';
+    var sc = scenes[s];
+    if(scene) scene.innerHTML = sc.name;
+    var i = 0;
     (function next(){
-      if(i>=sc.lines.length){
-        setTimeout(function(){ s=(s+1)%scenes.length; runScene(); },2600);
+      if(i >= sc.lines.length){
+        setTimeout(function(){ s = (s + 1) % scenes.length; runScene(); }, 2400);
         return;
       }
-      var ln=sc.lines[i++];
-      typeLine(ln[0],ln[1],next);
+      var ln = sc.lines[i++];
+      typeLine(ln[0], ln[1], next);
     })();
   }
   runScene();
@@ -696,14 +1588,30 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 
 /* ---------- capability tabs ---------- */
 (function(){
-  var tabs=document.querySelectorAll('.tab');
+  var tabs = document.querySelectorAll('.suite-tab');
   tabs.forEach(function(t){
-    t.addEventListener('click',function(){
-      tabs.forEach(function(x){x.classList.remove('on');});
+    t.addEventListener('click', function(){
+      tabs.forEach(function(x){ x.classList.remove('on'); });
       t.classList.add('on');
       ['p1','p2','p3','p4'].forEach(function(id){
-        var el=document.getElementById(id);
-        if(el) el.classList.toggle('panel-hide', id!==t.getAttribute('data-p'));
+        var el = document.getElementById(id);
+        if(el) el.classList.toggle('panel-hide', id !== t.getAttribute('data-p'));
+      });
+    });
+  });
+})();
+
+/* ---------- developer code tabs ---------- */
+(function(){
+  var tabs = document.querySelectorAll('.code-tab');
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      tabs.forEach(function(x){ x.classList.remove('on'); });
+      t.classList.add('on');
+      var target = t.getAttribute('data-code');
+      ['curl','node','widget'].forEach(function(id){
+        var el = document.getElementById('code-' + id);
+        if(el) el.classList.toggle('hide', id !== target);
       });
     });
   });
@@ -711,44 +1619,45 @@ document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
 
 /* ---------- agent builder demo ---------- */
 (function(){
-  var t=document.getElementById('btype'); if(!t) return;
-  var rows=document.querySelectorAll('#brows .brow');
-  var done=document.getElementById('bdone');
-  var demos=[
+  var t = document.getElementById('btype'); if(!t) return;
+  var rows = document.querySelectorAll('#brows .brow');
+  var done = document.getElementById('bdone');
+  var demos = [
     {txt:'I run a dental clinic in Pune. I want an agent that answers calls, quotes treatment prices and books appointments.',
-     out:['Smile Care Receptionist','Priya &#183; warm, professional','English, Hindi, Marathi','"Good evening, Smile Care. How may I help?"','Treatment needed, urgency, preferred slot','Books the slot, sends a reminder call']},
+     out:['Smile Care Receptionist','Priya &middot; warm, professional','English, Hindi, Marathi','"Good evening, Smile Care. How may I help?"','Treatment needed, urgency, preferred slot','Books the slot &amp; schedules reminder call']},
     {txt:'We sell solar panels to homeowners in Gujarat and need someone to call our website leads and qualify them.',
-     out:['Solar Lead Qualifier','Aarav &#183; confident, friendly','English, Hindi, Gujarati','"Hi, calling about your solar enquiry &#8212; got a minute?"','Roof type, monthly bill, ownership, timeline','Books a site survey with the engineer']}
+     out:['Solar Lead Qualifier','Aarav &middot; confident, friendly','English, Hindi, Gujarati','"Hi, calling about your solar enquiry — got a minute?"','Roof type, monthly bill, ownership, timeline','Books a site survey with the engineer']}
   ];
-  var d=0;
+  var d = 0;
   function run(){
-    var demo=demos[d];
-    rows.forEach(function(r){r.classList.remove('on');});
+    var demo = demos[d];
+    rows.forEach(function(r){ r.classList.remove('on'); });
     if(done) done.classList.remove('on');
-    for(var k=0;k<6;k++){ var c=document.getElementById('b'+k); if(c) c.innerHTML='&#8212;'; }
-    var i=0;
+    for(var k = 0; k < 6; k++){ var c = document.getElementById('b' + k); if(c) c.innerHTML = '&mdash;'; }
+    var i = 0;
     (function step(){
-      t.textContent=demo.txt.slice(0,i++);
-      if(i<=demo.txt.length){ setTimeout(step,22); return; }
-      var j=0;
+      t.textContent = demo.txt.slice(0, i++);
+      if(i <= demo.txt.length){ setTimeout(step, 20); return; }
+      var j = 0;
       (function fill(){
-        if(j>=6){
+        if(j >= 6){
           if(done) done.classList.add('on');
-          setTimeout(function(){ d=(d+1)%demos.length; run(); },4200);
+          setTimeout(function(){ d = (d + 1) % demos.length; run(); }, 4000);
           return;
         }
-        var cell=document.getElementById('b'+j);
-        if(cell) cell.innerHTML=demo.out[j];
+        var cell = document.getElementById('b' + j);
+        if(cell) cell.innerHTML = demo.out[j];
         if(rows[j]) rows[j].classList.add('on');
         j++;
-        setTimeout(fill,340);
+        setTimeout(fill, 300);
       })();
     })();
   }
-  var started=false;
-  var bio=new IntersectionObserver(function(es){
-    es.forEach(function(e){ if(e.isIntersecting&&!started){ started=true; run(); bio.disconnect(); } });
-  },{threshold:.3});
+  if (!('IntersectionObserver' in window)) { run(); return; }
+  var started = false;
+  var bio = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting && !started){ started = true; run(); bio.disconnect(); } });
+  },{threshold: 0.25});
   bio.observe(t);
 })();
 </script>
