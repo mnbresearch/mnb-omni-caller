@@ -958,4 +958,10 @@ tr.clickable:hover { background: var(--panel-2); }
   .pz-persona-grid { grid-template-columns: 1fr; }
   .pz-vol-row { grid-template-columns: repeat(2, 1fr); }
   .pz-customizer-panel { width: 100%; max-width: 100vw; }
+  .pz-stepper-bar { padding: 14px 16px; overflow-x: auto; gap: 8px; }
+  .pz-step-title { display: none; }
+  .pz-step-node.active .pz-step-title { display: inline; font-size: 0.8rem; }
+  .pz-step-inner { padding: 18px 16px; }
+  .pz-prio-row { flex-direction: column; align-items: flex-start; gap: 10px; }
+  .pz-prio-buttons { width: 100%; justify-content: flex-start; flex-wrap: wrap; }
 }

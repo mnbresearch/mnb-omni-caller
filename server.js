@@ -984,8 +984,9 @@ app.use('/api', (req, res, next) => {
   if (!req.user || !req.user.demo) return next();
   if (req.method !== 'GET') return res.status(403).json({ error: DEMO_WRITE_MSG });
   const p = req.path;
-  // v6 read endpoints serve their own demo sample data -> let them through
+  // v6 + personalization read endpoints serve sample/catalog data -> let them through
   if (p === '/verticals' || p === '/analytics/overview' || p === '/calls/live' ||
+      p === '/personalization' || p === '/modules' ||
       p.startsWith('/analytics/call/') || p.endsWith('/transcript')) return next();
   if (p === '/agents') return res.json({ bots: [demo.agent], total_records: 1 });
   if (p.startsWith('/agents/')) return res.json(demo.agent);

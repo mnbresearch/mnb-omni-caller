@@ -87,7 +87,7 @@ async function doSignup() {
     });
     $('loginOk').textContent = '\u2705 ' + (r.message || 'Account created.');
     $('loginOk').classList.remove('hidden');
-    if (r.activated) { setTimeout(function () { location.href = '/app'; }, 1200); } else { setTimeout(showLogin, 2500); }
+    if (r.activated) { setTimeout(function () { location.href = '/app#getstarted'; }, 900); } else { setTimeout(showLogin, 2500); }
   } catch (e) {
     $('loginError').textContent = e.message;
     $('loginError').classList.remove('hidden');

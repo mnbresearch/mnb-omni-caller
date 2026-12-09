@@ -11,16 +11,26 @@
 (function () {
   'use strict';
 
+  var DEFAULT_PERSONAS = {
+    sales_leader: { id: 'sales_leader', name: 'Sales & Growth Leadership', roleTitle: 'Sales Director / Growth Head', description: 'Prioritizes outbound campaigns, lead qualification, conversion velocity, and AI objection coaching.', recommendedWidgets: ['w_kpi_ribbon', 'w_quick_actions', 'w_campaign_progress', 'w_reminders_tasks', 'w_recent_calls', 'w_ai_coaching'], recommendedPinned: ['overview', 'tools', 'call', 'campaigns', 'contacts', 'reminders', 'trends', 'coaching', 'logs'], essentialCategories: ['calling', 'campaigns', 'insights'] },
+    call_center_mgr: { id: 'call_center_mgr', name: 'Call Center & Support Operations', roleTitle: 'Call Center / Operations Manager', description: 'Prioritizes real-time live calls, queue visibility, agent leaderboard rankings, and customer sentiment.', recommendedWidgets: ['w_kpi_ribbon', 'w_live_monitor', 'w_recent_calls', 'w_agent_performance', 'w_reminders_tasks', 'w_dnc_safety'], recommendedPinned: ['overview', 'tools', 'live', 'logs', 'lookup', 'leaderboard', 'reminders', 'blocklist', 'studio'], essentialCategories: ['calling', 'agents', 'insights'] },
+    executive: { id: 'executive', name: 'Executive & Strategic Command', roleTitle: 'CEO / Founder / Managing Director', description: 'Focuses on strategic business health, calling runway, high-level campaign conversion, and agent quality.', recommendedWidgets: ['w_kpi_ribbon', 'w_quick_actions', 'w_agent_performance', 'w_campaign_progress', 'w_recent_calls'], recommendedPinned: ['overview', 'tools', 'live', 'analytics', 'trends', 'campaigns', 'plan', 'billing'], essentialCategories: ['calling', 'insights', 'numbers'] },
+    smb_founder: { id: 'smb_founder', name: 'Small Business & Lean Operator', roleTitle: 'Small Business Owner / Founder', description: 'Streamlined, straightforward workflow for instant calling, automatic follow-ups, and prepaid minute tracking.', recommendedWidgets: ['w_quick_actions', 'w_kpi_ribbon', 'w_recent_calls', 'w_reminders_tasks'], recommendedPinned: ['overview', 'tools', 'getstarted', 'call', 'logs', 'contacts', 'plan', 'studio'], essentialCategories: ['calling', 'campaigns'] },
+    agency_admin: { id: 'agency_admin', name: 'Agency & Multi-Client Consultant', roleTitle: 'Agency Partner / Lead Gen Consultant', description: 'Focuses on multi-agent deployment, white-labeled voice widgets, number provisioning, and data export.', recommendedWidgets: ['w_kpi_ribbon', 'w_quick_actions', 'w_agent_performance', 'w_campaign_progress', 'w_recent_calls'], recommendedPinned: ['overview', 'tools', 'studio', 'templates', 'voicewidget', 'campaigns', 'export', 'numbers', 'billing'], essentialCategories: ['agents', 'campaigns', 'numbers'] },
+    tech_dev: { id: 'tech_dev', name: 'Developer & Technical Integrator', roleTitle: 'Full-Stack Engineer / Integrator', description: 'Focuses on REST API integration, webhook endpoints, event logging, and embeddable Web Voice SDK.', recommendedWidgets: ['w_kpi_ribbon', 'w_quick_actions', 'w_api_health', 'w_live_monitor', 'w_recent_calls'], recommendedPinned: ['overview', 'tools', 'apikeys', 'integrations', 'voicewidget', 'testing', 'logs'], essentialCategories: ['agents', 'settings'] }
+  };
+
   // State container
   var state = {
     user: null,
     pz: null,
-    personas: {},
+    personas: Object.assign({}, DEFAULT_PERSONAS),
     widgetsCatalog: {},
     modules: [],
     orgModules: {},
     loaded: false
   };
+  var fetchInFlight = null;
 
   function E(s) {
     if (s == null) return '';
@@ -40,24 +50,30 @@
     }
   }
 
-  // Fetch personalization configuration from API
+  // Fetch personalization configuration from API (deduplicated)
   async function fetchPersonalization() {
-    try {
-      var res = await fetch('/api/personalization', { cache: 'no-store' });
-      if (!res.ok) return null;
-      var data = await res.json();
-      if (!data.ok) return null;
-      state.pz = data.personalization || {};
-      state.personas = data.personas || {};
-      state.widgetsCatalog = data.widgetsCatalog || {};
-      state.modules = data.modules || [];
-      state.orgModules = data.orgModules || {};
-      state.loaded = true;
-      return state;
-    } catch (e) {
-      console.warn('[Personalization] fetch failed:', e.message);
-      return null;
-    }
+    if (fetchInFlight) return fetchInFlight;
+    fetchInFlight = (async function () {
+      try {
+        var res = await fetch('/api/personalization', { cache: 'no-store' });
+        if (!res.ok) return null;
+        var data = await res.json();
+        if (!data.ok) return null;
+        state.pz = data.personalization || {};
+        state.personas = (data.personas && Object.keys(data.personas).length) ? data.personas : Object.assign({}, DEFAULT_PERSONAS);
+        state.widgetsCatalog = data.widgetsCatalog || {};
+        state.modules = data.modules || [];
+        state.orgModules = data.orgModules || {};
+        state.loaded = true;
+        return state;
+      } catch (e) {
+        console.warn('[Personalization] fetch failed:', e.message);
+        return null;
+      } finally {
+        fetchInFlight = null;
+      }
+    })();
+    return fetchInFlight;
   }
 
   // Save personalization configuration to API
@@ -75,6 +91,12 @@
         if (data.modules) state.modules = data.modules;
         applySidebarPersonalization();
         T('Workspace preferences saved');
+        return true;
+      } else if (res.status === 403) {
+        // Read-only demo mode: apply locally for live preview
+        state.pz = merged;
+        applySidebarPersonalization();
+        T('Demo preview updated locally (sign up to save permanently)', 4000);
         return true;
       } else {
         T(data.error || 'Failed to save preferences');
@@ -97,6 +119,12 @@
         if (data.modules) state.modules = data.modules;
         applySidebarPersonalization();
         T('Reset to ' + (state.personas[roleId] ? state.personas[roleId].name : 'defaults'));
+        return true;
+      } else if (res.status === 403 && state.personas[roleId]) {
+        var p = state.personas[roleId];
+        state.pz = Object.assign({}, state.pz || {}, { role: p.id, widgets: p.recommendedWidgets.slice(), pinnedTools: p.recommendedPinned.slice(), hiddenModules: [] });
+        applySidebarPersonalization();
+        T('Demo preview switched to ' + p.name);
         return true;
       }
       return false;
@@ -192,6 +220,12 @@
   function renderToolsView() {
     if (!toolsView) toolsView = mkView('tools');
     if (!toolsView) return;
+
+    if (!state.loaded && !fetchInFlight) {
+      fetchPersonalization().then(function (ok) {
+        if (ok && (location.hash || '').replace('#', '') === 'tools') renderToolsView();
+      });
+    }
 
     var pz = state.pz || {};
     var pinnedSet = new Set(pz.pinnedTools || []);
@@ -592,8 +626,8 @@
         kpiAct.innerHTML = '<button class="btn ghost small" onclick="window.switchView(\'billing\')">+ Top Up</button>';
       }
 
-      // Sync data from overview metric elements if available
-      setTimeout(function () {
+      // Sync data from overview metric elements immediately and whenever loadOverview updates them
+      function syncKpis() {
         var mMin = document.getElementById('metricMinutes');
         var mCap = document.getElementById('metricCap');
         var mCal = document.getElementById('metricCalls');
@@ -614,7 +648,14 @@
         if (mRat && pRat) pRat.textContent = mRat.textContent;
         if (mDur && pDur) pDur.textContent = mDur.textContent;
         if (mSen && pSen) pSen.textContent = mSen.textContent;
-      }, 300);
+      }
+      syncKpis();
+      setTimeout(syncKpis, 300);
+      setTimeout(syncKpis, 1200);
+      var mCalEl = document.getElementById('metricCalls');
+      if (mCalEl && typeof MutationObserver !== 'undefined') {
+        new MutationObserver(syncKpis).observe(mCalEl, { childList: true, characterData: true, subtree: true });
+      }
     }
 
     // 2. Quick Actions (w_quick_actions)
@@ -677,7 +718,9 @@
         if (!rows.length) {
           recentBody.innerHTML = '<div class="muted" style="padding:24px;text-align:center">No call records yet. Dispatch your first AI call to see transcripts and recordings here.</div>';
         } else {
+          var rowsById = {};
           var rowsHtml = rows.map(function (log) {
+            rowsById[String(log.id)] = log;
             var sentScore = Number(log.sentiment_score || 0);
             var sentColor = sentScore > 0.2 ? 'var(--good,#43b97f)' : (sentScore < -0.2 ? 'var(--bad,#e05d55)' : 'var(--muted,#97938c)');
             var dur = log.call_duration != null ? Math.round(Number(log.call_duration)) + 's' : '&mdash;';
@@ -688,7 +731,7 @@
               '  <td><span class="pz-chip ' + (log.call_status === 'completed' ? 'good' : 'warn') + '">' + E(log.call_status || 'ended') + '</span></td>',
               '  <td>' + dur + '</td>',
               '  <td style="color:' + sentColor + ';font-weight:600">' + (log.sentiment_score != null ? log.sentiment_score : '&mdash;') + '</td>',
-              '  <td><button class="btn ghost small" onclick="openCallDrawer(\'' + E(log.id) + '\')">Inspect</button></td>',
+              '  <td><button class="btn ghost small pz-inspect-call" data-log-id="' + E(log.id) + '">Inspect</button></td>',
               '</tr>'
             ].join('\n');
           }).join('\n');
@@ -699,6 +742,13 @@
             '  <tbody>' + rowsHtml + '</tbody>',
             '</table>'
           ].join('\n');
+
+          recentBody.querySelectorAll('.pz-inspect-call').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var log = rowsById[btn.getAttribute('data-log-id')];
+              if (log && typeof window.openDrawer === 'function') window.openDrawer(log);
+            });
+          });
 
           var recAct = document.getElementById('wact-w_recent_calls');
           if (recAct) {
@@ -1000,6 +1050,14 @@
     if (!onboardingView) onboardingView = mkView('getstarted');
     if (!onboardingView) return;
 
+    if (!state.loaded && !fetchInFlight) {
+      fetchPersonalization().then(function (ok) {
+        if (ok && (location.hash || '').replace('#', '') === 'getstarted') {
+          renderOnboardingWizard();
+        }
+      });
+    }
+
     var pz = state.pz || {};
     if (pz.role && !onbData.role) onbData.role = pz.role;
     if (pz.industry && !onbData.industry) onbData.industry = pz.industry;
@@ -1027,7 +1085,7 @@
     else if (onbStep === 2) stepContent = renderOnbStep2();
     else if (onbStep === 3) stepContent = renderOnbStep3();
     else if (onbStep === 4) stepContent = renderOnbStep4();
-    else if (onbStep === 5) stepContent = renderOnbStep5();
+    else if (onbStep === 5) stepContent = '<div class="pz-step-inner"><p class="muted" style="padding:24px 0">Loading your operational checklist&hellip;</p></div>';
 
     onboardingView.innerHTML = [
       '<header class="view-head">',
@@ -1047,6 +1105,16 @@
     ].join('\n');
 
     wireOnboardingEvents();
+
+    if (onbStep === 5) {
+      renderOnbStep5().then(function (html) {
+        var body = onboardingView && onboardingView.querySelector('.pz-onb-body');
+        if (body && onbStep === 5) {
+          body.innerHTML = html;
+          wireOnboardingEvents();
+        }
+      });
+    }
   }
 
   function renderOnbStep1() {
@@ -1105,7 +1173,8 @@
   }
 
   function renderOnbStep2() {
-    var personasList = Object.keys(state.personas).map(function (k) { return state.personas[k]; });
+    var personaMap = (state.personas && Object.keys(state.personas).length) ? state.personas : DEFAULT_PERSONAS;
+    var personasList = Object.keys(personaMap).map(function (k) { return personaMap[k]; });
     return [
       '<div class="pz-step-inner">',
       '  <h3>Step 2: What is your primary professional role?</h3>',
@@ -1389,6 +1458,7 @@
     mkNav('tools', '&#8862;', 'Tools Directory', 'call');
 
     var prevSwitch = window.switchView;
+    if (prevSwitch && prevSwitch.__pzSwitchWrapped) return;
     window.switchView = function (view) {
       if (view === 'tools') {
         document.querySelectorAll('.view').forEach(function (v) { v.classList.add('hidden'); });
@@ -1421,12 +1491,35 @@
       }
       return res;
     };
+    window.switchView.__pzSwitchWrapped = true;
+  }
+
+  /* Hook startApp so logging in without a page reload loads personalization immediately */
+  function hookStartApp() {
+    var prevStartApp = window.startApp;
+    if (typeof prevStartApp === 'function' && !prevStartApp.__pzWrapped) {
+      window.startApp = async function () {
+        var r = prevStartApp.apply(this, arguments);
+        await fetchPersonalization();
+        applySidebarPersonalization();
+        var curHash = (location.hash || '').replace('#', '') || 'overview';
+        if (curHash === 'tools') renderToolsView();
+        else if (curHash === 'getstarted') renderOnboardingWizard();
+        else if (curHash === 'overview') renderDashboard();
+        return r;
+      };
+      window.startApp.__pzWrapped = true;
+    }
   }
 
   /* Bootstrapping */
+  hookViewSwitcher();
+  hookStartApp();
+
   async function boot() {
-    await fetchPersonalization();
     hookViewSwitcher();
+    hookStartApp();
+    await fetchPersonalization();
     applySidebarPersonalization();
 
     var curHash = (location.hash || '').replace('#', '');
